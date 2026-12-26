@@ -25,7 +25,7 @@ const images = [photos.gardenFromStage, photos.gardenNight, photos.main2008, pho
 const facts = [
   ['Ran', '3 August 2006 to 13 July 2014, with a year off in 2015'],
   ['Festivals', 'Nine, one every summer'],
-  ['Founders', new Intl.ListFormat('en-GB').format(founders)],
+  ['Co-founders', new Intl.ListFormat('en-GB').format(founders)],
   ['Homes', 'A garden and then a field in Beckenham, and Highams Hill Farm in Bromley'],
   ['Size', 'From about 150 people in 2006 to about 2,000 in 2010'],
   ['Name', 'LeeFest, with a capital F'],

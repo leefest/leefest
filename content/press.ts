@@ -15,7 +15,7 @@ export type Coverage = {
 export const boilerplate = {
   short:
     'LeeFest was an independent, volunteer-run UK music festival. It began in a back garden in Beckenham in August 2006 and ran for nine summers, growing into an award-winning weekend on a farm in Bromley. In 2016 its story carried on as Neverworld.',
-  long: 'LeeFest began in August 2006, when a group of teenage friends were told not to have a house party and put on a festival in the garden instead. About 150 people came. It moved to a school field in 2008 and to Highams Hill Farm in Bromley in 2010, and stayed non-profit and run by volunteers. It won the Grass Roots Festival Award at the 2009 UK Festival Awards and Best Independent Festival at the 2012 AIM Independent Music Awards. In 2015 it took a year off, and Android told its story in a television advert. It was founded by Alex Brooks, Andy Denny, Lee Denny, David Hayes and Rich LeGate. From 2016 the festival became Neverworld, in the Kent countryside, and that story is told at neverworld.co.uk.',
+  long: 'LeeFest began in August 2006, when a group of friends were told not to have a house party and put on a festival in the garden instead. About 150 people came. It moved to a school field in 2008 and to Highams Hill Farm in Bromley in 2010, and stayed non-profit and run by volunteers. It won the Grass Roots Festival Award at the 2009 UK Festival Awards and Best Independent Festival at the 2012 AIM Independent Music Awards. In 2015 it took a year off, and Android told its story in a television advert. Its five co-founders are Alex Brooks, Andy Denny, Lee Denny, David Hayes and Rich LeGate. From 2016 the festival became Neverworld, in the Kent countryside, and that story is told at neverworld.co.uk.',
 }
 
 export const reviews = [
