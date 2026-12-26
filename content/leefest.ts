@@ -26,21 +26,21 @@ const photo = (
 ): Photo => ({ src: `/photos/${file}.jpg`, width, height, alt, caption, credit })
 
 export const photos = {
-  goldenStage: photo('2014-golden-stage', 2000, 1333, 'The backs of a crowd in front of a stage lit in gold', 'Main stage from the crowd, 2014', 'Lou Humphreys'),
+  paint2014: photo('2014-paint', 1800, 1201, 'A packed crowd throwing red, yellow and blue powder paint into the air in front of a big top and a giant painted palm tree', 'The paint fight, 2014'),
   gardenFromStage: photo('2007-garden-from-stage', 604, 453, 'View over a drum kit to people sitting on the lawn of a leafy back garden', 'From the stage, back garden, 2007'),
   gardenNight: photo('2006-garden-night', 800, 521, 'Two guitarists playing on a dark garden stage, blurred with movement', 'The first LeeFest after dark, 2006'),
   gardenStage: photo('2007-garden-stage', 450, 600, 'A group in red T-shirts on a small covered stage in a back garden', 'The crew on the garden stage, 2007'),
   main2008: photo('2008-main-stage', 800, 600, 'A crowd at dusk in front of a small outdoor stage with a green canopy', 'Main stage at dusk, 2008'),
   beach2009: photo('2009-beach', 800, 534, 'Two people in lifeguard outfits playing volleyball on sand by the main stage', 'Beach volleyball in Beckenham, 2009'),
-  friends2010: photo('2010-friends', 800, 533, 'Five smiling people by the main stage, one in a hi-vis vest', 'By the main stage, first year at the farm, 2010'),
+  fromStage2010: photo('2010-from-stage', 800, 533, 'View past a drum kit and guitarists to a crowd filling the field in front of the main stage', 'From the main stage, first year at the farm, 2010'),
   build2011: photo('2011-build', 1600, 1200, 'Two people unloading a truck, one in a T-shirt reading: LeeFest is what happens when your parents go away', 'Unloading. The T-shirt reads “LeeFest is what happens when your parents go away”, 2011'),
-  main2012: photo('2012-main-stage', 800, 533, 'People sitting on the grass in front of the main stage', 'Main stage, 2012'),
+  evening2012: photo('2012-evening', 800, 533, 'Low sun over a blue big top, with people crossing the field and someone in a straw hat taking a photo', 'Evening by the big top, 2012'),
   koala2012: photo('2012-koala-dj', 800, 533, 'A DJ in a koala onesie seen from behind, playing to a full tent', 'DJ in a koala suit, 2012'),
   main2013: photo('2013-main-stage', 640, 427, 'A large seated crowd in the sun in front of the main stage', 'Main stage, 2013', 'Gem Redford'),
   bubbles2013: photo('2013-bubbles', 1600, 1068, 'Giant soap bubbles floating over people outside a tent', 'Bubbles, 2013', 'WardPics'),
-  guitars2013: photo('2013-guitars', 1600, 1067, 'Three guitarists on the main stage in black and white', 'Main stage, 2013', 'WardPics'),
-  hands2014: photo('2014-hands', 1600, 1067, 'Hands raised in silhouette against bright green light', 'Hands in the crowd, 2014', 'Lou Humphreys'),
-  sunset2014: photo('2014-sunset', 800, 533, 'Sun setting behind the bar tent and flags', 'Sunset at Highams Hill Farm, 2014', 'Jaime González'),
+  noisettes2013: photo('2013-noisettes', 640, 427, 'A singer in a gold skirt silhouetted against the dusk, one arm out over the crowd', 'Noisettes, 2013'),
+  scroobius2014: photo('2014-scroobius-pip', 1000, 667, 'Scroobius Pip at the edge of the stage at dusk, facing a crowd with their hands up', 'Scroobius Pip, 2014'),
+  night2014: photo('2014-night', 1800, 1201, 'A crowd at night facing a brightly lit stage hung with LeeFest banners', 'Dan le Sac vs Scroobius Pip, main stage, 2014'),
   shoulders2014: photo('2014-shoulders', 1000, 667, 'Someone on shoulders with arms out, facing the lit main stage', 'Frightened Rabbit, 2014', 'Liam Bendell'),
 } satisfies Record<string, Photo>
 
@@ -119,7 +119,7 @@ const years: Year[] = [
     text: 'Too loud for Beckenham, we went looking for a farmer who would have us. The council took some persuading, so we read up on licensing law and the physics of noise, and got our licence. There was room for camping at last.',
     acts: ['The Futureheads', 'Does It Offend You, Yeah?', 'The King Blues', 'Fenech-Soler', 'Hot Club de Paris', 'Johnny Foreigner', 'King Charles', 'Keston Cobblers Club', 'Starsmith', 'Jakwob'],
     poster: poster(2010, 1024, 1536),
-    photos: [photos.friends2010],
+    photos: [photos.fromStage2010],
     source: 'Original poster; DIY review. Wikipedia lists Bastille for 2010, but they are not on the poster, so they are left out here. Noise, farm and licence: the festival’s own history, 2012.',
   },
   {
@@ -139,7 +139,7 @@ const years: Year[] = [
     text: 'We decided to stop growing for a while and make it better instead. That year LeeFest won Best Independent Festival at the AIM Independent Music Awards.',
     acts: ['Mystery Jets', 'Ghostpoet', 'Bastille', 'Slow Club', 'Summer Camp', 'Casiokids', 'Jakwob', 'Public Service Broadcasting', 'The Skints'],
     poster: poster(2012, 1400, 1977),
-    photos: [photos.main2012, photos.koala2012],
+    photos: [photos.evening2012, photos.koala2012],
     source: 'Original poster; eFestivals, DIY and Clash. Wikipedia gives July, which is wrong. No size is given because the sources disagree: the festival’s own history says a capacity of 2,500, eFestivals says 2,000 a day. The decision not to grow: the festival’s own history, January 2012.',
   },
   {
@@ -149,7 +149,7 @@ const years: Year[] = [
     text: 'We wanted to stay independent, so we asked the people who came. On Kickstarter, 680 of them put in more than £50,000, and 160 joined the Campfire Cabinet to help decide what we did next. The Skints, who had been on the bill in our first field, were top of the bill on the Sunday.',
     acts: ['Noisettes', 'Delphic', 'London Grammar', 'Clean Bandit', 'Public Service Broadcasting', 'King Charles', 'Stanton Warriors', 'The Skints'],
     poster: poster(2013, 1400, 1807),
-    photos: [photos.main2013, photos.bubbles2013, photos.guitars2013],
+    photos: [photos.main2013, photos.bubbles2013, photos.noisettes2013],
     source: 'Original posters, 2008 and 2013; eFestivals 2013 (Sunday headliner); urban75; Access All Areas, 6 May 2014 (Kickstarter).',
   },
   {
@@ -159,7 +159,7 @@ const years: Year[] = [
     text: 'Our fifth year at Highams Hill, and the last. Several of the names lower down the poster did not stay there long.',
     acts: ['The Cribs', 'Frightened Rabbit', 'Dan le Sac vs Scroobius Pip', 'MØ', 'Years & Years', 'Young Fathers', 'Jack Garratt', 'Maribou State', 'Rae Morris', 'Krafty Kuts', 'Palace', 'The Magic Gang', 'Fickle Friends'],
     poster: poster(2014, 1400, 1980),
-    photos: [photos.hands2014, photos.shoulders2014, photos.sunset2014],
+    photos: [photos.night2014, photos.scroobius2014, photos.shoulders2014],
     source: 'Original poster; eFestivals 2014.',
   },
   {

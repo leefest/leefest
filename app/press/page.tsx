@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 const years = eras.flatMap((era) => era.years)
 const coverageYears = [...new Set(coverage.map(({ year }) => year))].sort((a, b) => b - a)
 const posters = years.flatMap(({ poster }) => poster ?? [])
-const images = [photos.gardenFromStage, photos.gardenNight, photos.main2008, photos.main2012]
+const images = [photos.gardenFromStage, photos.gardenNight, photos.main2008, photos.evening2012]
 
 const facts = [
   ['Ran', '3 August 2006 to 13 July 2014, with a year off in 2015'],

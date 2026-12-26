@@ -16,7 +16,7 @@ export default function Home() {
       <main>
         <Story />
         <Eras />
-        <FullBleed photo={photos.goldenStage} />
+        <FullBleed photo={photos.paint2014} />
         <EarlyActs />
         <Praise />
         <People />
