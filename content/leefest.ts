@@ -257,8 +257,16 @@ export const coverage = ['BBC News', 'The Guardian', 'ITV News', 'Xfm', 'Campaig
 /** Alphabetical by surname, always together and always the same size. */
 export const founders = ['Alex Brooks', 'Andy Denny', 'Lee Denny', 'David Hayes', 'Rich LeGate']
 
-/** The copy on YouTube (fJSOIvMmBTs) is now private, so this links to a report instead. */
+/**
+ * The finished 2015 advert, from the festival's own copy, without the 2016 ticket
+ * screens we later added at each end. Shown here with Lee Denny's approval. If the
+ * makers ask us to take it down, delete it from Mux and remove Film.tsx. The video
+ * itself lives on Mux and plays only on leefest.com. Never add it to this repository.
+ */
 export const film = {
+  playbackId: 'wFmeIq7fs9ODNWRrf33PZNYffxCS300i02PVUexKntInU',
+  restrictionId: 'bMXcqpoLH1Kyib397iHB1C8X00hDVkws00j6Uu3Z9KXtM',
+  poster: '/film/android-leefest-2015.jpg',
   report: 'https://lbbonline.com/news/adameveddb-takes-the-party-outside-for-latest-fun-filled-android-film',
 }
 
