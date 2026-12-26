@@ -2,12 +2,13 @@
 
 Read `README.md` first. This is a public archive of a real festival made by real people, so accuracy matters more than polish.
 
-- Facts live in `content/leefest.ts`. Never add a date, number, act, award or quote without a source, and record the source beside it. If sources disagree, use the safest wording and note the conflict.
+- Facts live in `content/leefest.ts` and `content/press.ts`. Never add a date, number, act, award or quote without a source, and record the source beside it. If sources disagree, use the safest wording and note the conflict.
 - Wikipedia is wrong about some LeeFest dates. The first festival was 3 August 2006 (original poster), and 2012 was 29 and 30 June.
 - Credit is shared. The five founders are always listed together, alphabetically by surname, at the same size. Do not describe LeeFest as one person's work.
 - Credit the photographer on every photo. Do not use photos in which children can be identified.
 - Do not publish addresses, phone numbers, email addresses or anything from private messages.
 - Use names or "they" for people unless you have been told their pronouns.
+- The page grows with the festival: small snapshots for the garden, full width by the last night. Keep that when adding years or images.
 - The design is black ink on white paper, like the logo. Let the posters and photographs supply the colour. No coloured panels, novelty type or jokes in headings.
 - The site speaks as “we”, the group of friends who made the festival, in the voice LeeFest used at the time: modest, resourceful, dry and warm. The team’s own words for it in 2012 were energetic, creative, resourceful, approachable, modest and confident. Short sentences, real details, no hype. The humour comes from what happened, not from jokes.
 - British English.

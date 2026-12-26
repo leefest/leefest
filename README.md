@@ -19,7 +19,9 @@ Merging to `main` puts the site live. Every pull request gets its own preview li
 
 Nearly everything is in [`content/leefest.ts`](content/leefest.ts): years, line-ups, photos, awards, quotes and credits. Each year has a `source` note saying where its facts came from.
 
-- **Add a photo:** save a JPEG no more than 1,600 pixels wide in `public/photos/`, add it to `photos` with its real width and height, a description and the photographer's name, then use it in a year or in `components/Gallery.tsx`.
+The press centre at `/press` takes its coverage and standard description from [`content/press.ts`](content/press.ts). The home page widens through four `eras`, set in `components/Eras.tsx`.
+
+- **Add a photo:** save a JPEG no more than 1,600 pixels wide in `public/photos/`, add it to `photos` with its real width and height, a description and the photographer's name, then use it in a year's `photos`.
 - **Add a poster:** save it as `public/posters/leefest-YEAR.jpg` and add `poster: poster(YEAR, width, height)` to that year.
 
 The posters for 2006 and 2008 have a home address, phone numbers and an email address painted out. Please keep it that way.

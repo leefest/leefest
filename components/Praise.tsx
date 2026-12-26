@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import { awards, coverage, quotes } from '@/content/leefest'
 
 export default function Praise() {
@@ -35,6 +36,11 @@ export default function Praise() {
             ))}
           </div>
           <p className="mt-16 text-quiet">Also covered by {new Intl.ListFormat('en-GB').format(coverage)}.</p>
+          <p className="mt-3">
+            <Link href="/press" className="link inline-block py-2">
+              Press centre
+            </Link>
+          </p>
         </div>
       </div>
     </section>
