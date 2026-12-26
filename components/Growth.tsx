@@ -36,7 +36,7 @@ export default function Growth() {
           How it grew
         </h2>
         <p className="max-w-xl">
-          Each dot is 50 people. Filled dots are people who came. Open dots show the capacity, where we have no reliable count. For 2011, 2013 and 2014 we have neither.
+          We used to measure this in Portaloos. There were none in 2006, one in 2007, six in 2008 and 14 in 2009. Here it is in people, at 50 to a dot. Filled dots came. Open dots are the capacity, where we have no reliable count, and for 2011, 2013 and 2014 we have neither.
         </p>
       </div>
       <ul className="mt-12 grid grid-cols-12 gap-x-2 sm:gap-x-4 lg:gap-x-8">

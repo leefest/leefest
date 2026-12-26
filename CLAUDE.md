@@ -9,5 +9,6 @@ Read `README.md` first. This is a public archive of a real festival made by real
 - Do not publish addresses, phone numbers, email addresses or anything from private messages.
 - Use names or "they" for people unless you have been told their pronouns.
 - The design is black ink on white paper, like the logo. Let the posters and photographs supply the colour. No coloured panels, novelty type or jokes in headings.
-- Copy is plain, understated British English.
+- The site speaks as “we”, the group of friends who made the festival, in the voice LeeFest used at the time: modest, resourceful, dry and warm. The team’s own words for it in 2012 were energetic, creative, resourceful, approachable, modest and confident. Short sentences, real details, no hype. The humour comes from what happened, not from jokes.
+- British English.
 - Before opening a pull request, run `npm run typecheck` and `npm run build`, and look at the page at phone and desktop widths. `main` is the live site.

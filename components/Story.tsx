@@ -6,10 +6,10 @@ export default function Story() {
       </h2>
       <div className="grid gap-x-10 gap-y-5 text-lead md:grid-cols-2">
         <p>
-          In August 2006 Lee Denny was 16. The family were going on holiday, and the one rule was no house party. Lee and a group of friends built a stage at the bottom of the garden in Beckenham and put on a festival instead. About 150 people came.
+          In August 2006 Lee was 16, Lee’s parents were going on holiday, and they left us one strict instruction. So we did the logical thing and built a stage at the end of the garden. About 150 people came. It was a silly idea, and probably the best summer we ever had.
         </p>
         <p>
-          Two years later it needed a field, and then a farm. It stayed independent and volunteer-run, raised money for charity, won two national awards and gave a lot of new bands an early summer stage. Its last two editions were for 5,000 people.
+          We kept going for eleven years. The garden became a field, and the field became a farm. Friends became a crew, and anyone who wanted to make something could join it. We stayed independent, booked new bands beside known ones, and won two national awards.
         </p>
       </div>
     </section>
