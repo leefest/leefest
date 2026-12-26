@@ -11,7 +11,7 @@ const description =
   'The story of LeeFest, from 150 people in a back garden in Beckenham in 2006 to an award-winning independent festival run by volunteers, a year off and an Android advert in 2015, and what became Neverworld.'
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://www.leefest.com'),
+  metadataBase: new URL('https://leefest.com'),
   title,
   description,
   alternates: { canonical: '/' },
@@ -30,16 +30,16 @@ const structuredData = {
     {
       '@type': 'WebSite',
       name: 'LeeFest',
-      url: 'https://www.leefest.com/',
-      about: { '@id': 'https://www.leefest.com/#leefest' },
-      mentions: { '@id': 'https://www.neverworld.co.uk/#neverworld' },
+      url: 'https://leefest.com/',
+      about: { '@id': 'https://leefest.com/#leefest' },
+      mentions: { '@id': 'https://neverworld.co.uk/#neverworld' },
     },
     {
       '@type': 'Organization',
-      '@id': 'https://www.leefest.com/#leefest',
+      '@id': 'https://leefest.com/#leefest',
       name: 'LeeFest',
-      url: 'https://www.leefest.com/',
-      logo: 'https://www.leefest.com/leefest-logo.png',
+      url: 'https://leefest.com/',
+      logo: 'https://leefest.com/leefest-logo.png',
       description: `${description} From 2016 the festival continued as Neverworld.`,
       foundingDate: '2006-08-03',
       foundingLocation: { '@type': 'Place', name: 'Beckenham, London' },
@@ -49,9 +49,9 @@ const structuredData = {
     },
     {
       '@type': 'Organization',
-      '@id': 'https://www.neverworld.co.uk/#neverworld',
+      '@id': 'https://neverworld.co.uk/#neverworld',
       name: 'Neverworld',
-      url: 'https://www.neverworld.co.uk/',
+      url: 'https://neverworld.co.uk/',
       description: 'The festival that LeeFest became, from 2016.',
     },
   ],

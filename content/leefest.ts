@@ -264,7 +264,7 @@ export const film = {
 }
 
 export const links = {
-  neverworld: 'https://www.neverworld.co.uk',
+  neverworld: 'https://neverworld.co.uk',
   leeDenny: 'https://leedenny.com',
   wildkind: 'https://wildkind.co.uk',
 }
