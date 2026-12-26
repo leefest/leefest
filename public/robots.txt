@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.leefest.com/sitemap.xml
+Sitemap: https://leefest.com/sitemap.xml
