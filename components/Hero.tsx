@@ -1,27 +1,19 @@
 import Image from 'next/image'
+import { photos } from '@/content/leefest'
+import Picture from './Picture'
 
+/** The same festival ten years apart: from its first stage, and of its last. */
 export default function Hero() {
   return (
-    <section className="min-h-screen flex flex-col items-center justify-center px-4 py-16 md:py-24 bg-[var(--background)]">
-      <div className="max-w-4xl mx-auto text-center">
-        <div className="mb-8">
-          <div className="w-full max-w-md md:max-w-lg mx-auto mb-8">
-            <Image
-              src="/leefest-logo.png"
-              alt="LeeFest Logo"
-              width={400}
-              height={200}
-              priority
-              unoptimized
-              className="w-full h-auto"
-              style={{ background: 'transparent' }}
-            />
-          </div>
-        </div>
-        <h1 className="text-2xl md:text-3xl lg:text-4xl font-light text-balance max-w-2xl mx-auto">
-          A back garden festival that became something bigger. 2006–2015.
-        </h1>
+    <header className="wrap grid gap-x-6 gap-y-10 pb-20 pt-7 md:grid-cols-[1fr_2.6fr] lg:pb-32 lg:pt-9">
+      <Image src="/leefest-logo.png" alt="LeeFest" width={1241} height={900} priority sizes="(min-width: 1024px) 200px, 128px" className="h-auto w-32 lg:w-[12.5rem]" />
+
+      <h1 className="max-w-[22ch] text-display">LeeFest began in a back garden in 2006 and ended, eleven festivals later, on a farm in Kent.</h1>
+
+      <div className="w-2/3 self-end md:w-full">
+        <Picture photo={photos.gardenFromStage} sizes="(min-width: 768px) 27vw, 66vw" priority />
       </div>
-    </section>
+      <Picture photo={photos.fireworks2017} sizes="(min-width: 768px) 70vw, 100vw" priority />
+    </header>
   )
 }

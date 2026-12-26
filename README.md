@@ -1,88 +1,31 @@
-# LeeFest Legacy Website
+# leefest.com
 
-A single-page website celebrating LeeFest — a grassroots music festival that ran from 2006-2015.
+The story of LeeFest, the festival that started in a back garden in 2006. One page, built with Next.js, TypeScript and Tailwind, hosted on Vercel.
 
-## Getting Started
+## Run it
 
-### Prerequisites
-
-- Node.js 22 LTS or later
-- npm or yarn
-
-### Installation
+Needs Node 22 or later.
 
 ```bash
-npm install
-```
-
-### Development
-
-```bash
-npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) in your browser.
-
-### Build
-
-```bash
+npm ci
+npm run dev        # http://localhost:3000
+npm run typecheck
 npm run build
-npm start
 ```
 
-## Deployment
+Merging to `main` puts the site live. Every pull request gets its own preview link.
 
-This project is configured for Vercel deployment. Simply connect your repository to Vercel and deploy.
+## Change the words, dates or photos
 
-## Assets Needed
+Nearly everything is in [`content/leefest.ts`](content/leefest.ts): years, line-ups, photos, awards, quotes and credits. Each year has a `source` note saying where its facts came from.
 
-The following assets need to be added to the project:
+- **Add a photo:** save a JPEG no more than 1,600 pixels wide in `public/photos/`, add it to `photos` with its real width and height, a description and the photographer's name, then use it in a year or in `components/Gallery.tsx`.
+- **Add a poster:** save it as `public/posters/leefest-YEAR.jpg` and add `poster: poster(YEAR, width, height)` to that year.
 
-### Images
-- `/public/logo.svg` or `/public/logo.png` - LeeFest logo
-- `/public/posters/2006.jpg` through `/public/posters/2015.jpg` - Festival posters (portrait orientation)
-- `/public/photos/` - 6-10 curated photos
-- `/public/press/` - Press outlet logos (The Guardian, BBC Radio 1, NME, Louder Than War)
-- `/public/og-image.jpg` - Open Graph image (1200x630px)
-- `/public/favicon.ico` - Favicon
+The posters for 2006 and 2008 have a home address, phone numbers and an email address painted out. Please keep it that way.
 
-### Video
-- Update the YouTube/Vimeo embed URL in `components/AndroidCampaign.tsx`
+## Still missing
 
-## Project Structure
-
-```
-├── app/
-│   ├── layout.tsx      # Root layout with SEO metadata
-│   ├── page.tsx        # Main page
-│   └── globals.css     # Global styles
-├── components/
-│   ├── Hero.tsx
-│   ├── Story.tsx
-│   ├── Awards.tsx
-│   ├── Press.tsx
-│   ├── Posters.tsx
-│   ├── Artists.tsx
-│   ├── PhotoGallery.tsx
-│   ├── AndroidCampaign.tsx
-│   ├── Legacy.tsx
-│   └── Footer.tsx
-└── public/             # Static assets
-```
-
-## Features
-
-- ✅ Mobile-first responsive design
-- ✅ SEO optimized with meta tags and schema.org markup
-- ✅ Accessible (WCAG AA compliant)
-- ✅ Fast loading with Next.js Image optimization
-- ✅ Touch-friendly interactions
-- ✅ Smooth scrolling carousels
-- ✅ Dark mode support
-
-## Tech Stack
-
-- Next.js 15 (App Router)
-- TypeScript
-- Tailwind CSS
-- Vercel (hosting)
+- Posters for 2011, 2012, 2013, 2014 and 2017
+- A clean scan of the 2007 and 2010 posters (the ones here are restored copies)
+- The names of the photographers behind the pictures credited to "LeeFest archive"

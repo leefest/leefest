@@ -1,44 +1,32 @@
+import EarlyActs from '@/components/EarlyActs'
+import Film from '@/components/Film'
+import FullBleed from '@/components/FullBleed'
+import Gallery from '@/components/Gallery'
+import Growth from '@/components/Growth'
 import Hero from '@/components/Hero'
+import Next from '@/components/Next'
+import People from '@/components/People'
+import Praise from '@/components/Praise'
 import Story from '@/components/Story'
-import Awards from '@/components/Awards'
-import Press from '@/components/Press'
-import Posters from '@/components/Posters'
-import Artists from '@/components/Artists'
-import PhotoGallery from '@/components/PhotoGallery'
-import AndroidCampaign from '@/components/AndroidCampaign'
-import Legacy from '@/components/Legacy'
-import Footer from '@/components/Footer'
-import FadeInSection from '@/components/FadeInSection'
+import Years from '@/components/Years'
+import { photos } from '@/content/leefest'
 
 export default function Home() {
   return (
-    <main className="min-h-screen">
+    <>
       <Hero />
-      <FadeInSection>
+      <main>
         <Story />
-      </FadeInSection>
-      <FadeInSection>
-        <Awards />
-      </FadeInSection>
-      <FadeInSection>
-        <Press />
-      </FadeInSection>
-      <FadeInSection>
-        <Posters />
-      </FadeInSection>
-      <FadeInSection>
-        <Artists />
-      </FadeInSection>
-      <FadeInSection>
-        <PhotoGallery />
-      </FadeInSection>
-      <FadeInSection>
-        <AndroidCampaign />
-      </FadeInSection>
-      <FadeInSection>
-        <Legacy />
-      </FadeInSection>
-      <Footer />
-    </main>
+        <Growth />
+        <FullBleed photo={photos.goldenStage} />
+        <Years />
+        <Film />
+        <EarlyActs />
+        <Gallery />
+        <Praise />
+        <People />
+      </main>
+      <Next />
+    </>
   )
 }
