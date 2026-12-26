@@ -1,4 +1,4 @@
-import { earlyActs } from '@/content/leefest'
+import { earlyActs, moreActs } from '@/content/leefest'
 
 export default function EarlyActs() {
   return (
@@ -7,28 +7,27 @@ export default function EarlyActs() {
         <h2 id="acts" className="text-title">
           Early appearances
         </h2>
-        <p className="mt-4 max-w-xs text-quiet">Some of the acts who played LeeFest before most people had heard them.</p>
+        <p className="mt-4 max-w-xs text-quiet">Where they were on our bill, and what they did next.</p>
       </div>
-      <table className="w-full text-left">
-        <thead className="sr-only">
-          <tr>
-            <th scope="col">Act</th>
-            <th scope="col">Played LeeFest</th>
-            <th scope="col">What followed</th>
-          </tr>
-        </thead>
-        <tbody>
+      <div>
+        <ul>
           {earlyActs.map((act) => (
-            <tr key={act.name} className="grid grid-cols-[1fr_auto] gap-x-6 border-t border-rule py-4 sm:table-row sm:py-0 sm:[&>*]:py-4">
-              <th scope="row" className="text-title font-medium sm:w-2/5">
-                {act.name}
-              </th>
-              <td className="tabular-nums sm:w-24">{act.year}</td>
-              <td className="col-span-2 text-quiet">{act.then}</td>
-            </tr>
+            <li key={act.name} className="grid gap-x-8 gap-y-2 border-t border-rule py-5 sm:grid-cols-[2fr_3fr]">
+              <h3 className="text-title font-medium">{act.name}</h3>
+              <div className="max-w-[36rem]">
+                <p>{act.since}</p>
+                <p className="mt-1 text-quiet">
+                  {act.year}. {act.played}
+                </p>
+              </div>
+            </li>
           ))}
-        </tbody>
-      </table>
+        </ul>
+        <p className="max-w-[44rem] border-t border-rule pt-5 text-quiet">
+          <span className="text-ink">Also on the bill early: </span>
+          {new Intl.ListFormat('en-GB').format(moreActs)}.
+        </p>
+      </div>
     </section>
   )
 }

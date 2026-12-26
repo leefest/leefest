@@ -153,11 +153,11 @@ const years: Year[] = [
     year: 2013,
     date: '12 to 14 July',
     place: 'Highams Hill Farm',
-    text: 'We wanted to stay independent, so we asked the people who came. On Kickstarter, 680 of them put in more than £50,000, and 160 joined the Campfire Cabinet to help decide what we did next.',
+    text: 'We wanted to stay independent, so we asked the people who came. On Kickstarter, 680 of them put in more than £50,000, and 160 joined the Campfire Cabinet to help decide what we did next. The Skints, who had been on the bill in our first field, were top of the bill on the Sunday.',
     acts: ['Noisettes', 'Delphic', 'London Grammar', 'Clean Bandit', 'Public Service Broadcasting', 'King Charles', 'Stanton Warriors', 'The Skints'],
     poster: poster(2013, 1400, 1807),
     photos: [photos.main2013, photos.bubbles2013, photos.guitars2013],
-    source: 'Original poster; urban75; Access All Areas, 6 May 2014 (Kickstarter).',
+    source: 'Original posters, 2008 and 2013; eFestivals 2013 (Sunday headliner); urban75; Access All Areas, 6 May 2014 (Kickstarter).',
   },
   {
     year: 2014,
@@ -195,7 +195,7 @@ const years: Year[] = [
     place: 'Near Edenbridge, Kent',
     size: 'Capacity 5,000.',
     text: 'The last one with Lee’s name on it. It had long since stopped being about one person’s garden, and that December it became Neverworld.',
-    acts: ['Jake Bugg', 'Annie Mac', 'Slaves', 'Kae Tempest', 'Jungle (DJ set)', 'Wild Beasts', 'Maribou State'],
+    acts: ['Jake Bugg', 'Annie Mac', 'Slaves', 'Kae Tempest', 'Jungle (DJ set)', 'Wild Beasts', 'Tom Grennan', 'Parcels', 'Georgia', 'Shame', 'Maribou State'],
     poster: poster(2017, 1288, 1796, 'The Neverland line-up poster, 2017'),
     photos: [photos.flamingos2017],
     source: 'Original poster; eFestivals 2017; KentOnline; Access All Areas, 13 December 2017 (rename). Reason for the name: the festival’s own notes, November 2015.',
@@ -210,27 +210,80 @@ export const eras = [
   { name: 'The Neverland', scale: 'neverland', from: 2016, to: 2017 },
 ].map((era) => ({ ...era, years: years.filter(({ year }) => year >= era.from && year <= era.to) }))
 
-/** Acts who played before the thing they are now best known for. */
+/**
+ * Chosen by how well known they are now, not by where they were on the poster.
+ * `played` says "On the bill" where the running order or poster lists them but we
+ * have not found a review of the set. Sources: eFestivals line-ups, published
+ * reviews and the festival's own stage times; later facts from the Official
+ * Charts, the Mercury Prize, the BRITs and Wikipedia, checked December 2026.
+ */
 export const earlyActs = [
-  { name: 'Bastille', year: 2012, then: 'Pompeii came out the following February' },
-  { name: 'London Grammar', year: 2013, then: 'Two months before their first album' },
-  { name: 'Clean Bandit', year: 2013, then: 'Six months before Rather Be' },
-  { name: 'Years & Years', year: 2014, then: 'Won the BBC Sound of 2015 the next January' },
-  { name: 'Young Fathers', year: 2014, then: 'Won the Mercury Prize that autumn' },
-  { name: 'Jack Garratt', year: 2014, then: 'BRITs Critics’ Choice for 2016' },
-  { name: 'Loyle Carner', year: 2016, then: 'Six months before a first album' },
-  { name: 'Little Simz', year: 2016, then: 'Won the Mercury Prize in 2022' },
+  { name: 'Little Simz', year: 2016, played: 'Friday, main stage', since: 'Won the Mercury Prize in 2022 and headlined The O2 in 2025.' },
+  { name: 'Bastille', year: 2012, played: 'Saturday afternoon, main stage', since: 'Three number one albums and a BRIT Award. Pompeii came out eight months later.' },
+  { name: 'London Grammar', year: 2013, played: 'Saturday, around dusk', since: 'First album out that September. Two number ones since.' },
+  { name: 'Clean Bandit', year: 2013, played: 'Sunday', since: 'Rather Be was a number one six months later, and won a Grammy. Three more number ones followed.' },
+  { name: 'Years & Years', year: 2014, played: 'Saturday, third from the top', since: 'BBC Sound of 2015 the next January, then a number one single and album.' },
+  { name: 'MØ', year: 2014, played: 'Saturday, second from the top', since: 'Lean On, a year later, was one of the best-selling songs in the world.' },
+  { name: 'Loyle Carner', year: 2016, played: 'On the bill, Thursday, Tootles Circus', since: 'First album six months later. Two Mercury nominations since.' },
+  { name: 'Young Fathers', year: 2014, played: 'On the bill, Friday, Lava Lounge', since: 'Won the Mercury Prize that October. Scored 28 Years Later.' },
+  { name: 'Tom Grennan', year: 2017, played: 'On the bill, Friday afternoon, main stage', since: 'Three number one albums in a row.' },
+  { name: 'Parcels', year: 2017, played: 'Friday, half an hour, main stage', since: 'Coachella and Glastonbury in 2025.' },
 ]
 
-export const awards = [
-  { title: 'Best Grassroots Festival', by: 'UK Festival Awards', year: 2009 },
+/** On the bill early, in the order they appeared. Same sources as above. */
+export const moreActs = [
+  'Starsmith (2009)',
+  'Public Service Broadcasting (2011, 2012 and 2013)',
+  'Jack Garratt (2014)',
+  'Maribou State (2014 and 2017)',
+  'Palace (2014)',
+  'The Big Moon (2016)',
+  'Georgia (2017)',
+  'Hak Baker (2017)',
+  'Hannah Peel (2017)',
+  'Shame (2017)',
+  'Sorry (2017)',
+]
+
+export type Award = { title: string; by: string; year: number }
+
+/**
+ * 2009: NME, November 2009. 2012: The Line of Best Fit, 29 October 2012.
+ * 2016: National Outdoor Events Association winners announcement.
+ */
+export const awards: Award[] = [
+  { title: 'Grass Roots Festival Award', by: 'UK Festival Awards', year: 2009 },
   { title: 'Best Independent Festival', by: 'AIM Independent Music Awards', year: 2012 },
+  { title: 'Event Team of the Year', by: 'National Outdoor Events Association', year: 2016 },
+]
+
+/**
+ * 2009: the festival's press release. 2012: Festival Kidz. 2013: The Quietus
+ * (AIM) and Access All Areas (line-up). 2014: DIY. 2016: UK Festival Awards
+ * shortlist, 31 October 2016, and the NOEA announcement.
+ */
+export const nominations: Award[] = [
+  { title: 'Runner-up, Event of the Year', by: 'National Outdoor Events Association', year: 2016 },
+  { title: 'Grass Roots Festival Award', by: 'UK Festival Awards', year: 2016 },
+  { title: 'Best Independent Festival', by: 'AIM Independent Music Awards', year: 2014 },
+  { title: 'Best Independent Festival', by: 'AIM Independent Music Awards', year: 2013 },
+  { title: 'Best Line-Up', by: 'UK Festival Awards', year: 2013 },
+  { title: 'Best Line-Up', by: 'UK Festival Awards', year: 2012 },
+  { title: 'Best Small Festival', by: 'UK Festival Awards', year: 2009 },
+  { title: 'Best Toilets', by: 'UK Festival Awards', year: 2009 },
+]
+
+/** Given to one of us rather than all of us. Flavour, December 2012; NOEA, November 2016. */
+export const personalAwards: (Award & { to: string })[] = [
+  { title: 'Judges’ Award', by: 'National Outdoor Events Association', year: 2016, to: 'Lee Denny' },
+  { title: 'Achievement Through the Arts', by: 'Spirit of London Awards', year: 2012, to: 'Lee Denny' },
 ]
 
 export const quotes = [
   {
-    text: 'This is one of the best, no, THE best small festival we’ve done.',
-    by: 'The Holloways, on stage, 2009',
+    text: 'LeeFest has a talent for picking tomorrow’s next big British acts.',
+    by: '100 Days and Nights, 2016',
+    href: 'https://100daysandnights.com/the-scene-leefest-presents-neverland/',
   },
   {
     text: 'A very friendly, non-corporate affair with a big heart and a lot of enthusiasm.',
@@ -238,12 +291,13 @@ export const quotes = [
     href: 'https://www.urban75.org/blog/photos-of-leefest-2013-a-small-but-perfectly-formed-non-profit-festival-in-the-south-of-england/',
   },
   {
-    text: 'Hats off to you! That’s the sort of direct action we need in the current live music scene.',
-    by: 'Steve Lamacq, BBC Radio 1',
+    text: 'This is one of the best, no, THE best small festival we’ve done.',
+    by: 'The Holloways, on stage, 2009',
   },
 ]
 
-export const coverage = ['The Guardian', 'BBC Radio 1', 'BBC 6 Music', 'ITV National News', 'London Tonight', 'Time Out', 'Metro', 'DIY', 'Clash']
+/** Each of these is in content/press.ts. */
+export const coverage = ['BBC Radio 1', 'BBC Radio 6 Music', 'The Guardian', 'ITV News', 'The Telegraph', 'Music Week', 'Time Out', 'Clash', 'DIY']
 
 /** Alphabetical by surname, always together and always the same size. */
 export const founders = ['Alex Brooks', 'Andy Denny', 'Lee Denny', 'David Hayes', 'Rich LeGate']
@@ -254,6 +308,7 @@ export const alsoCredited = [
   { name: 'Chris Meredith', note: 'Booked the line-ups and became a director of the festival. Chris died in September 2019.' },
   { name: 'Finlay Dow-Smith', note: 'Played the very first LeeFest, and came back as Starsmith.' },
   { name: 'Squib Swain', note: 'Artist liaison in the early field years, and visuals in the garden in 2007.' },
+  { name: 'Steph Denny, Phil Grice and Liam Hall', note: 'Led the bars, the power and the site in 2016.' },
   { name: 'Sophie Howe, Ali Monk, Sophie Sandham and James Wallace', note: 'The 2017 team, with Sophie Sandham on sustainability, Ali on traders and James on marketing.' },
 ]
 

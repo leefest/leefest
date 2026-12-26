@@ -3,8 +3,8 @@ import Image from 'next/image'
 import Link from 'next/link'
 import Next from '@/components/Next'
 import Picture from '@/components/Picture'
-import { awards, eras, founders, photos } from '@/content/leefest'
-import { boilerplate, coverage } from '@/content/press'
+import { awards, earlyActs, eras, founders, nominations, personalAwards, photos, type Award } from '@/content/leefest'
+import { boilerplate, coverage, reviews } from '@/content/press'
 
 const title = 'LeeFest press centre'
 const description = 'Facts, awards, press coverage, posters and images from LeeFest, the UK music festival that ran from 2006 to 2017.'
@@ -41,6 +41,25 @@ function Section({ id, title, children }: { id: string; title: string; children:
   )
 }
 
+function AwardList({ awards, large }: { awards: (Award & { to?: string })[]; large?: boolean }) {
+  return (
+    <ul>
+      {awards.map((award) => (
+        <li key={award.title + award.year} className="grid gap-x-8 border-t border-rule py-4 sm:grid-cols-[1fr_4fr]">
+          <p className="tabular-nums">{award.year}</p>
+          <div>
+            <p className={large ? 'text-title font-medium' : 'font-medium'}>{award.title}</p>
+            <p className="text-quiet">
+              {award.by}
+              {award.to && `, to ${award.to}`}
+            </p>
+          </div>
+        </li>
+      ))}
+    </ul>
+  )
+}
+
 export default function Press() {
   return (
     <>
@@ -68,20 +87,38 @@ export default function Press() {
         </Section>
 
         <Section id="awards" title="Awards">
-          <ul>
-            {awards.map((award) => (
-              <li key={award.title} className="grid gap-x-8 border-t border-rule py-4 first:border-t-0 first:pt-0 sm:grid-cols-[1fr_4fr]">
-                <p className="tabular-nums">{award.year}</p>
-                <div>
-                  <p className="text-title font-medium">{award.title}</p>
-                  <p className="mt-1 text-quiet">{award.by}</p>
-                </div>
-              </li>
-            ))}
-          </ul>
+          <AwardList awards={awards} large />
+          <h3 className="mb-5 mt-14 text-lead">Shortlisted</h3>
+          <AwardList awards={nominations} />
+          <h3 className="mb-5 mt-14 text-lead">Personal awards</h3>
+          <AwardList awards={personalAwards} />
+        </Section>
+
+        <Section id="artists" title="Artists">
+          <p className="max-w-2xl">
+            Acts who played, or were on the bill, on their way up include{' '}
+            {new Intl.ListFormat('en-GB').format(earlyActs.map(({ name, year }) => `${name} (${year})`))}.
+          </p>
+          <p className="mt-4">
+            <Link href="/#acts" className="link inline-block py-2">
+              What they did next
+            </Link>
+          </p>
         </Section>
 
         <Section id="coverage" title="Coverage">
+          <div className="mb-14 grid gap-10 md:grid-cols-3">
+            {reviews.map((review) => (
+              <figure key={review.by}>
+                <blockquote className="text-lead">“{review.text}”</blockquote>
+                <figcaption className="mt-3 text-sm text-quiet">
+                  <a href={review.href} className="link">
+                    {review.by}
+                  </a>
+                </figcaption>
+              </figure>
+            ))}
+          </div>
           {coverageYears.map((year) => (
             <div key={year} className="grid gap-x-8 border-t border-rule py-4 first:border-t-0 first:pt-0 sm:grid-cols-[1fr_4fr]">
               <h3 className="tabular-nums">{year}</h3>
