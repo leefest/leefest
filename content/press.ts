@@ -34,7 +34,7 @@ export const coverage: Coverage[] = [
   { outlet: 'Ad Break Anthems', title: 'Google Android, LeeFest', date: '23 November 2015', year: 2015, href: 'https://adbreakanthems.com/november-23-google-android-leefest/' },
   { outlet: 'LBB Online', title: 'adam&eveDDB Takes the Party Outside for Latest Fun-filled Android Film', date: '16 November 2015', year: 2015, href: 'https://lbbonline.com/news/adameveddb-takes-the-party-outside-for-latest-fun-filled-android-film' },
   { outlet: 'The Drum', title: 'Android continues to celebrate millennials’ achievements in new ad', date: '13 November 2015', year: 2015, href: 'https://www.thedrum.com/news/2015/11/13/android-continues-celebrate-millennials-achievements-new-ad' },
-  { outlet: 'Just Croydon', title: 'Review of LeeFest 2014: the little music festival that could', date: '24 July 2014', year: 2014, href: 'http://www.justcroydon.com/posts/20/culture/review-of-leefest-2014-the-little-music-festival-that-could' },
+  { outlet: 'The Croydon Citizen', title: 'Review of LeeFest 2014: the little music festival that could', date: '24 July 2014', year: 2014, href: 'http://thecroydoncitizen.com/culture/leefest-2014-little-festival/' },
   { outlet: 'Festivals For All', title: 'LeeFest 2014 Review', date: 'July 2014', year: 2014, href: 'http://www.festivalsforall.com/article/leefest-2014-review' },
   { outlet: 'The Listening Sessions, podcast', title: 'Episode 4, Leefest', date: '13 May 2014', year: 2014, href: 'https://podcasts.apple.com/gb/podcast/episode-4-leefest/id852482547?i=1000312690291' },
   { outlet: 'Access All Areas', title: 'LeeFest’s Lee Denny goes his own way', date: '6 May 2014', year: 2014, href: 'https://accessaa.co.uk/leefests-lee-denny-goes-his-own-way/' },
