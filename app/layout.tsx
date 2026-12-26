@@ -1,105 +1,66 @@
-import type { Metadata } from 'next'
-import { Inter } from 'next/font/google'
+import type { Metadata, Viewport } from 'next'
+import { Instrument_Sans } from 'next/font/google'
+import { awards, founders } from '@/content/leefest'
 import './globals.css'
 
-const inter = Inter({ subsets: ['latin'] })
+const sans = Instrument_Sans({ subsets: ['latin', 'latin-ext'], variable: '--font-sans' })
+
+const title = 'LeeFest: the festival that started in a back garden, 2006 to 2015'
+const description =
+  'The story of LeeFest, from 150 people in a back garden in Beckenham in 2006 to an award-winning independent festival run by volunteers, a year off and an Android advert in 2015, and what became Neverworld.'
 
 export const metadata: Metadata = {
-  title: 'LeeFest — The Back Garden Festival (2006-2015) | Founded by Lee Denny',
-  description: 'LeeFest started in a 16-year-old\'s back garden in Beckenham and grew into an award-winning independent festival. 100% volunteer-run, it launched careers of Bastille, London Grammar, Years & Years and more.',
-  keywords: ['LeeFest', 'LeeFest festival', 'Lee Denny festival', 'Bromley music festival', 'Beckenham festival', 'Back garden festival UK', 'UK independent festival', 'Volunteer-run festival UK', 'Android LeeFest advert'],
-  authors: [{ name: 'Lee Denny', url: 'https://leedenny.com' }],
-  openGraph: {
-    title: 'LeeFest — The Back Garden Festival (2006-2015)',
-    description: 'LeeFest started in a 16-year-old\'s back garden in Beckenham and grew into an award-winning independent festival. 100% volunteer-run, it launched careers of Bastille, London Grammar, Years & Years and more.',
-    url: 'https://leefest.com',
-    siteName: 'LeeFest',
-    type: 'website',
-    images: [
-      {
-        url: '/og-image.jpg',
-        width: 1200,
-        height: 630,
-        alt: 'LeeFest Festival',
-      },
-    ],
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'LeeFest — The Back Garden Festival (2006-2015)',
-    description: 'LeeFest started in a 16-year-old\'s back garden in Beckenham and grew into an award-winning independent festival.',
-    images: ['/og-image.jpg'],
-  },
-  robots: {
-    index: true,
-    follow: true,
-  },
-  alternates: {
-    canonical: 'https://leefest.com',
-  },
+  metadataBase: new URL('https://www.leefest.com'),
+  title,
+  description,
+  alternates: { canonical: '/' },
+  openGraph: { title, description, url: '/', siteName: 'LeeFest', type: 'website', locale: 'en_GB' },
+  twitter: { card: 'summary_large_image', title, description },
 }
 
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode
-}) {
+export const viewport: Viewport = { themeColor: '#f7f7f5' }
+
+/** neverworld.co.uk uses the same two ids, so search engines can join the halves of the story. */
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      name: 'LeeFest',
+      url: 'https://www.leefest.com/',
+      about: { '@id': 'https://www.leefest.com/#leefest' },
+      mentions: { '@id': 'https://www.neverworld.co.uk/#neverworld' },
+    },
+    {
+      '@type': 'Organization',
+      '@id': 'https://www.leefest.com/#leefest',
+      name: 'LeeFest',
+      url: 'https://www.leefest.com/',
+      logo: 'https://www.leefest.com/leefest-logo.png',
+      description: `${description} From 2016 the festival continued as Neverworld.`,
+      foundingDate: '2006-08-03',
+      foundingLocation: { '@type': 'Place', name: 'Beckenham, London' },
+      founder: founders.map((name) => ({ '@type': 'Person', name })),
+      award: awards.map((award) => `${award.title}, ${award.by} ${award.year}`),
+      sameAs: ['https://en.wikipedia.org/wiki/LeeFest'],
+    },
+    {
+      '@type': 'Organization',
+      '@id': 'https://www.neverworld.co.uk/#neverworld',
+      name: 'Neverworld',
+      url: 'https://www.neverworld.co.uk/',
+      description: 'The festival that LeeFest became, from 2016.',
+    },
+  ],
+}
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
-      <head>
-        <link rel="icon" href="/favicon.ico" />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              '@context': 'https://schema.org',
-              '@type': 'MusicEvent',
-              name: 'LeeFest',
-              description: 'A back garden festival that became something bigger. 2006–2015.',
-              startDate: '2006-08-31',
-              endDate: '2015',
-              location: {
-                '@type': 'Place',
-                name: 'Highams Hill Farm',
-                address: {
-                  '@type': 'PostalAddress',
-                  addressLocality: 'Beckenham',
-                  addressRegion: 'London',
-                  addressCountry: 'GB',
-                },
-              },
-              organizer: {
-                '@type': 'Person',
-                name: 'Lee Denny',
-                url: 'https://leedenny.com',
-              },
-              award: [
-                'Best Grassroots Festival — UK Festival Awards 2009',
-                'Best Independent Festival — AIM Independent Music Awards 2012',
-              ],
-            }),
-          }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              '@context': 'https://schema.org',
-              '@type': 'Organization',
-              name: 'LeeFest',
-              description: 'A back garden festival that became something bigger. 2006–2015.',
-              foundingDate: '2006',
-              founder: {
-                '@type': 'Person',
-                name: 'Lee Denny',
-                url: 'https://leedenny.com',
-              },
-              url: 'https://leefest.com',
-            }),
-          }}
-        />
-      </head>
-      <body className={inter.className}>{children}</body>
+    <html lang="en-GB" className={sans.variable}>
+      <body>
+        {children}
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
+      </body>
     </html>
   )
 }

@@ -1,88 +1,36 @@
-# LeeFest Legacy Website
+# leefest.com
 
-A single-page website celebrating LeeFest — a grassroots music festival that ran from 2006-2015.
+The story of LeeFest, the festival that started in a back garden in 2006. One page, built with Next.js, TypeScript and Tailwind, hosted on Vercel.
 
-## Getting Started
+## Run it
 
-### Prerequisites
-
-- Node.js 22 LTS or later
-- npm or yarn
-
-### Installation
+Needs Node 22 or later.
 
 ```bash
-npm install
-```
-
-### Development
-
-```bash
-npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) in your browser.
-
-### Build
-
-```bash
+npm ci
+npm run dev        # http://localhost:3000
+npm run typecheck
 npm run build
-npm start
 ```
 
-## Deployment
+Merging to `main` puts the site live. Every pull request gets its own preview link.
 
-This project is configured for Vercel deployment. Simply connect your repository to Vercel and deploy.
+## Change the words, dates or photos
 
-## Assets Needed
+Nearly everything is in [`content/leefest.ts`](content/leefest.ts): years, line-ups, photos, awards, quotes and credits. Each year has a `source` note saying where its facts came from.
 
-The following assets need to be added to the project:
+The press centre at `/press` takes its coverage and standard description from [`content/press.ts`](content/press.ts). The home page widens through three `eras`, set in `components/Eras.tsx`, and closes on 2015 in `components/Ending.tsx`.
 
-### Images
-- `/public/logo.svg` or `/public/logo.png` - LeeFest logo
-- `/public/posters/2006.jpg` through `/public/posters/2015.jpg` - Festival posters (portrait orientation)
-- `/public/photos/` - 6-10 curated photos
-- `/public/press/` - Press outlet logos (The Guardian, BBC Radio 1, NME, Louder Than War)
-- `/public/og-image.jpg` - Open Graph image (1200x630px)
-- `/public/favicon.ico` - Favicon
+## Where the story stops
 
-### Video
-- Update the YouTube/Vimeo embed URL in `components/AndroidCampaign.tsx`
+This site covers 2006 to 2015. Everything from 2016 is on [neverworld.co.uk](https://www.neverworld.co.uk), which opens by linking back here. Each year’s line-up, artists, awards, posters and press live on one site only, so please don’t add 2016 or later here. The structured data in `app/layout.tsx` uses ids that both sites share.
 
-## Project Structure
+- **Add a photo:** save a JPEG no more than 1,600 pixels wide in `public/photos/`, add it to `photos` with its real width and height, a description and the photographer's name, then use it in a year's `photos`.
+- **Add a poster:** save it as `public/posters/leefest-YEAR.jpg` and add `poster: poster(YEAR, width, height)` to that year.
 
-```
-├── app/
-│   ├── layout.tsx      # Root layout with SEO metadata
-│   ├── page.tsx        # Main page
-│   └── globals.css     # Global styles
-├── components/
-│   ├── Hero.tsx
-│   ├── Story.tsx
-│   ├── Awards.tsx
-│   ├── Press.tsx
-│   ├── Posters.tsx
-│   ├── Artists.tsx
-│   ├── PhotoGallery.tsx
-│   ├── AndroidCampaign.tsx
-│   ├── Legacy.tsx
-│   └── Footer.tsx
-└── public/             # Static assets
-```
+The posters for 2006 and 2008 have a home address, phone numbers and an email address painted out. Please keep it that way.
 
-## Features
+## Still missing
 
-- ✅ Mobile-first responsive design
-- ✅ SEO optimized with meta tags and schema.org markup
-- ✅ Accessible (WCAG AA compliant)
-- ✅ Fast loading with Next.js Image optimization
-- ✅ Touch-friendly interactions
-- ✅ Smooth scrolling carousels
-- ✅ Dark mode support
-
-## Tech Stack
-
-- Next.js 15 (App Router)
-- TypeScript
-- Tailwind CSS
-- Vercel (hosting)
+- A clean scan of the 2007 and 2010 posters (the ones here are restored copies)
+- The names of the photographers behind the pictures credited to "LeeFest archive"
