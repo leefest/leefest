@@ -17,7 +17,7 @@ Merging to `main` puts the site live. Every pull request gets its own preview li
 
 ## Change the words, dates or photos
 
-Nearly everything is in [`content/leefest.ts`](content/leefest.ts): years, line-ups, photos, awards, quotes and credits. Each year has a `source` note saying where its facts came from.
+Nearly everything is in [`content/leefest.ts`](content/leefest.ts): years, line-ups, photos, awards and quotes. Each year has a `source` note saying where its facts came from.
 
 The press centre at `/press` takes its coverage and standard description from [`content/press.ts`](content/press.ts). The home page widens through three `eras`, set in `components/Eras.tsx`, and closes on 2015 in `components/Ending.tsx`.
 
@@ -25,7 +25,7 @@ The press centre at `/press` takes its coverage and standard description from [`
 
 This site covers 2006 to 2015. Everything from 2016 is on [neverworld.co.uk](https://neverworld.co.uk), which opens by linking back here. Each year’s line-up, artists, awards, posters and press live on one site only, so please don’t add 2016 or later here. The structured data in `app/layout.tsx` uses ids that both sites share.
 
-- **Add a photo:** save a JPEG no more than 1,600 pixels wide in `public/photos/`, add it to `photos` with its real width and height, a description and the photographer's name, then use it in a year's `photos`.
+- **Add a photo:** save a JPEG no more than 1,600 pixels wide in `public/photos/`, add it to `photos` with its real width and height, a description and a caption, then use it in a year's `photos`.
 - **Add a poster:** save it as `public/posters/leefest-YEAR.jpg` and add `poster: poster(YEAR, width, height)` to that year.
 
 The posters for 2006 and 2008 have a home address, phone numbers and an email address painted out. Please keep it that way.
@@ -41,4 +41,3 @@ The film is stored with Mux, not here, because this repository is public. `app/a
 ## Still missing
 
 - A clean scan of the 2007 and 2010 posters (the ones here are restored copies)
-- The names of the photographers behind the pictures credited to "LeeFest archive"

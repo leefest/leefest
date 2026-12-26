@@ -149,7 +149,7 @@ export default function Press() {
 
         <Section id="images" title="Posters and images">
           <p className="max-w-2xl">
-            Select an image to enlarge it, then save it from there. These come from the festival’s own archive. Photographs elsewhere on this site belong to the photographers named beside them, so please ask them first.
+            Select an image to enlarge it, then save it from there. These come from the festival’s own archive. Please ask us before using any other photograph from this site.
           </p>
           <p className="mt-4">
             <a href="/leefest-logo.png" download className="link inline-block py-2">

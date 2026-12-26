@@ -7,13 +7,13 @@ type Props = {
   priority?: boolean
 }
 
-/** A photo with its caption and photographer. */
+/** A photo with its caption. */
 export default function Picture({ photo, sizes, priority }: Props) {
   return (
     <figure>
       <Zoom photo={photo} sizes={sizes} priority={priority} />
       <figcaption className="caption">
-        {photo.caption}. {photo.credit}
+        {photo.caption}
       </figcaption>
     </figure>
   )

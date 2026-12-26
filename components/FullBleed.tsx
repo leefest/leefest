@@ -7,7 +7,7 @@ export default function FullBleed({ photo }: { photo: Photo }) {
     <figure>
       <Image src={photo.src} width={photo.width} height={photo.height} alt={photo.alt} sizes="100vw" className="h-auto w-full" />
       <figcaption className="wrap caption">
-        {photo.caption}. {photo.credit}
+        {photo.caption}
       </figcaption>
     </figure>
   )

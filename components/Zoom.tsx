@@ -37,7 +37,7 @@ export default function Zoom({ photo, sizes, priority }: Props) {
             <Image {...image} sizes="92vw" loading="eager" className="h-auto w-full" />
             <figcaption className="mt-3 flex items-start justify-between gap-6 text-sm">
               <span>
-                {photo.caption}. {photo.credit}
+                {photo.caption}
               </span>
               <button type="button" onClick={() => dialog.current?.close()} className="-mt-2 min-h-11 shrink-0 underline underline-offset-4">
                 Close
