@@ -27,7 +27,7 @@ const facts = [
   ['Festivals', 'Nine, one every summer'],
   ['Founders', new Intl.ListFormat('en-GB').format(founders)],
   ['Homes', 'A garden and then a field in Beckenham, and Highams Hill Farm in Bromley'],
-  ['Size', 'From about 150 people in 2006 to a capacity of 2,500 in 2012'],
+  ['Size', 'From about 150 people in 2006 to about 2,000 in 2010'],
   ['Name', 'LeeFest, with a capital F'],
   ['Afterwards', 'Neverworld, from 2016'],
 ]
@@ -140,8 +140,8 @@ export default function Press() {
           ))}
           <p className="border-t border-rule pt-5 text-quiet">
             For festival coverage from 2016 onwards, see{' '}
-            <a href={links.neverworld} className="link">
-              Neverworld
+            <a href={`${links.neverworld}/press`} className="link">
+              Neverworld’s press page
             </a>
             .
           </p>
