@@ -96,4 +96,5 @@ export const coverage: Coverage[] = [
   { outlet: 'BBC News', title: 'From garden party to the new Glastonbury', date: '9 June 2010', year: 2010, href: 'https://www.bbc.co.uk/news/10204572' },
   { outlet: 'The Guardian', title: 'Far from the mainstream festival crowd', date: '20 May 2010', year: 2010, href: 'https://www.theguardian.com/culture/2010/may/20/small-music-festivals-top-10' },
   { outlet: 'StandOut', title: 'Lee… ding the way', date: '1 March 2010', year: 2010, href: 'https://www.standoutmagazine.co.uk/lee-ding-the-way/' },
+  { outlet: 'London Tonight, ITV', title: 'LeeFest news feature', date: '14 August 2009', year: 2009, href: 'https://www.youtube.com/watch?v=ZQi5_QB4Z6s' },
 ]
