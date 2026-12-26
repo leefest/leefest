@@ -9,8 +9,9 @@ Read `README.md` first. This is a public archive of a real festival made by real
 - Write “Julia Lowe”, not “Jules”.
 - Credit the photographer on every photo. Do not use photos in which children can be identified.
 - Do not publish addresses, phone numbers, email addresses or anything from private messages.
+- Never add the 2015 film file to this repository, which is public. It lives on Mux and plays only on leefest.com.
 - Use names or "they" for people unless you have been told their pronouns.
-- The page grows with the festival: small snapshots for the garden, full width by 2014. Keep that when adding years or images.
+- The page grows with the festival: small snapshots for the garden, full width by 2014 and the 2015 film. Keep that when adding years or images.
 - The story here ends in 2015 with the Android advert and hands over to neverworld.co.uk, which has everything from 2016. Do not add 2016 or later years, acts, awards or press. Keep the shared `@id`s in `app/layout.tsx`.
 - The live address is https://leefest.com. Use it without www; the www version redirects to it.
 - The design is black ink on white paper, like the logo. Let the posters and photographs supply the colour. No coloured panels, novelty type or jokes in headings.
