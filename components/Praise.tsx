@@ -9,7 +9,7 @@ export default function Praise() {
           Awards and press
         </h2>
         <div>
-          <ul className="grid gap-10 md:grid-cols-3">
+          <ul className="grid gap-10 md:grid-cols-2">
             {awards.map((award) => (
               <li key={award.title}>
                 <p className="text-title font-medium">{award.title}</p>

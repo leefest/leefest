@@ -3,11 +3,11 @@ import Image from 'next/image'
 import Link from 'next/link'
 import Next from '@/components/Next'
 import Picture from '@/components/Picture'
-import { awards, earlyActs, eras, founders, nominations, personalAwards, photos, type Award } from '@/content/leefest'
+import { awards, earlyActs, eras, founders, links, nominations, personalAwards, photos, type Award } from '@/content/leefest'
 import { boilerplate, coverage, reviews } from '@/content/press'
 
 const title = 'LeeFest press centre'
-const description = 'Facts, awards, press coverage, posters and images from LeeFest, the UK music festival that ran from 2006 to 2017.'
+const description = 'Facts, awards, press coverage, posters and images from LeeFest, the UK music festival that began in a back garden in 2006 and became Neverworld.'
 
 export const metadata: Metadata = {
   title,
@@ -22,12 +22,13 @@ const posters = years.flatMap(({ poster }) => poster ?? [])
 const images = [photos.gardenFromStage, photos.gardenNight, photos.main2008, photos.main2012]
 
 const facts = [
-  ['Ran', '3 August 2006 to 12 August 2017, with 2015 off'],
-  ['Festivals', 'Eleven'],
+  ['Ran', '3 August 2006 to 13 July 2014, with a year off in 2015'],
+  ['Festivals', 'Nine, one every summer'],
   ['Founders', new Intl.ListFormat('en-GB').format(founders)],
-  ['Homes', 'A garden and then a field in Beckenham, Highams Hill Farm in Bromley, and a farm near Edenbridge, Kent'],
-  ['Size', 'From about 150 people in 2006 to a capacity of 5,000 in 2016 and 2017'],
-  ['Name', 'LeeFest, with a capital F. From 2016, LeeFest Presents: The Neverland. From December 2017, Neverworld'],
+  ['Homes', 'A garden and then a field in Beckenham, and Highams Hill Farm in Bromley'],
+  ['Size', 'From about 150 people in 2006 to a capacity of 2,500 in 2012'],
+  ['Name', 'LeeFest, with a capital F'],
+  ['Afterwards', 'Neverworld, from 2016'],
 ]
 
 function Section({ id, title, children }: { id: string; title: string; children: React.ReactNode }) {
@@ -136,6 +137,13 @@ export default function Press() {
               </ul>
             </div>
           ))}
+          <p className="border-t border-rule pt-5 text-quiet">
+            For festival coverage from 2016 onwards, see{' '}
+            <a href={links.neverworld} className="link">
+              Neverworld
+            </a>
+            .
+          </p>
         </Section>
 
         <Section id="images" title="Posters and images">

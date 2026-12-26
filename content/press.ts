@@ -14,59 +14,26 @@ export type Coverage = {
 
 export const boilerplate = {
   short:
-    'LeeFest was an independent, volunteer-run UK music festival. It began in a back garden in Beckenham in August 2006 and ran for eleven festivals, the last on a farm in Kent in August 2017.',
-  long: 'LeeFest began in August 2006, when a group of teenage friends were told not to have a house party and put on a festival in the garden instead. About 150 people came. It moved to a school field in 2008, to Highams Hill Farm in Bromley in 2010, and to a wooded farm near Edenbridge in 2016 as LeeFest Presents: The Neverland, with a capacity of 5,000. It won the Grass Roots Festival Award at the 2009 UK Festival Awards and Best Independent Festival at the 2012 AIM Independent Music Awards, and its crew were the National Outdoor Events Association’s Event Team of the Year in 2016. It was founded by Alex Brooks, Andy Denny, Lee Denny, David Hayes and Rich LeGate. In December 2017 it became Neverworld.',
+    'LeeFest was an independent, volunteer-run UK music festival. It began in a back garden in Beckenham in August 2006 and ran for nine summers, growing into an award-winning weekend on a farm in Bromley. In 2016 its story carried on as Neverworld.',
+  long: 'LeeFest began in August 2006, when a group of teenage friends were told not to have a house party and put on a festival in the garden instead. About 150 people came. It moved to a school field in 2008 and to Highams Hill Farm in Bromley in 2010, and stayed non-profit and run by volunteers. It won the Grass Roots Festival Award at the 2009 UK Festival Awards and Best Independent Festival at the 2012 AIM Independent Music Awards. In 2015 it took a year off, and Android told its story in a television advert. It was founded by Alex Brooks, Andy Denny, Lee Denny, David Hayes and Rich LeGate. From 2016 the festival became Neverworld, in the Kent countryside, and that story is told at neverworld.co.uk.',
 }
 
 export const reviews = [
   { text: 'A gem in the abundance of corporate and plain old boring festivals', by: 'Clash, 2012', href: 'https://www.clashmusic.com/live/leefest-2012/' },
   { text: 'This impromptu shindig has flourished into a two-day extravaganza', by: 'DIY, 2012', href: 'https://diymag.com/review/live/leefest-2012' },
-  { text: 'I wish life everywhere would be like this', by: 'Festivals For All, 2017', href: 'https://www.festivalsforall.com/article/leefest-2017-review' },
+  { text: 'LeeFest has an excellent spirit and ethos', by: 'eFestivals, 2013', href: 'https://www.efestivals.co.uk/festivals/leefest/2013/review-overview.shtml' },
 ]
 
 /**
  * Newest first. Without a link, the piece was broadcast, printed or has since
  * gone offline, and is confirmed by a recording, a cutting or the press office’s log.
+ * Festival coverage from 2016 onwards is on neverworld.co.uk.
  */
 export const coverage: Coverage[] = [
   { outlet: 'Financial Times', title: 'The launchpad of mum and dad', date: 'October 2026', year: 2026, href: 'https://www.ft.com/content/db2ed7ac-3588-48d9-a3ae-7a64d3b72d14' },
-  { outlet: 'IQ Magazine', title: 'Trailblazer: Julia Lowe, Neverworld/Camp Wildfire', date: '25 January 2019', year: 2019, href: 'https://www.iqmagazine.com/2019/01/trailblazer-julia-lowe-neverworld-camp-wildfire/' },
-  { outlet: 'NME', title: 'The festival formerly known as LeeFest is becoming something deeply wholesome', date: '2019', year: 2019, href: 'https://www.nme.com/blogs/neverworld-festival-review-2538653' },
-  { outlet: 'Access All Areas', title: 'LeeFest rebrands as Neverworld', date: '13 December 2017', year: 2017, href: 'https://accessaa.co.uk/leefest-rebrands-neverworld/' },
-  { outlet: 'Music Week', title: 'LeeFest to be reborn as Neverworld for 2018', date: '13 December 2017', year: 2017, href: 'https://www.musicweek.com/live/read/leefest-to-be-reborn-as-neverworld-for-2018/070820' },
-  { outlet: 'IQ Magazine', title: 'LeeFest becomes Neverworld from 2018', date: '13 December 2017', year: 2017, href: 'https://www.iqmagazine.com/2017/12/leefest-becomes-neverworld-2018' },
-  { outlet: 'KentOnline', title: 'LeeFest to become Neverworld in the summer of 2018', date: '13 December 2017', year: 2017, href: 'https://www.kentonline.co.uk/whats-on/news/leefest-music-festival-relaunches-as-neverworld-for-2018-in-kent-156877/' },
-  { outlet: 'Ticketmaster Discover', title: 'LeeFest organisers reveal new Neverworld festival', date: 'December 2017', year: 2017, href: 'https://discover.ticketmaster.co.uk/music/leefest-organisers-reveal-new-neverworld-festival-36520/' },
-  { outlet: 'Evening Standard', title: 'LeeFest announces huge new 2018 festival Neverworld', date: 'December 2017', year: 2017, href: 'https://www.standard.co.uk/go/london/music/leefest-announces-huge-new-2018-festival-neverworld-a3718726.html' },
-  { outlet: 'Kent Live', title: 'LeeFest organisers return to Kent with new festival', date: 'December 2017', year: 2017, href: 'https://www.kentlive.news/whats-on/music-nightlife/leefest-organisers-return-kent-new-919760' },
-  { outlet: 'Supajam', title: 'LeeFest: The Neverland', date: '15 August 2017', year: 2017, href: 'https://supajam.com/live-reviews/leefest-the-neverland/' },
-  { outlet: 'KentOnline', title: 'Slaves, Radio 1’s Annie Mac, Jake Bugg and Kate Tempest play LeeFest Presents The Neverland', date: '7 August 2017', year: 2017, href: 'https://www.kentonline.co.uk/whats-on/news/tunbridge-wells-leefest-presents-neverland-with-annie-mac-and-jake-bugg-129948/' },
-  { outlet: 'Festivals For All', title: 'LeeFest 2017 Review', date: 'August 2017', year: 2017, href: 'https://www.festivalsforall.com/article/leefest-2017-review' },
-  { outlet: 'Pollstar', title: 'Revamped LeeFest celebrates successful premiere', date: '11 August 2016', year: 2016, href: 'https://news.pollstar.com/2016/08/11/revamped-leefest-celebrates-successful-premiere-2/' },
-  { outlet: 'Bespoke Magazine', title: 'We caught up with the founder of LeeFest, Lee Denny', date: '5 August 2016', year: 2016 },
-  { outlet: 'Popped Music', title: 'Festival Review: LeeFest 2016', date: '5 August 2016', year: 2016, href: 'https://poppedmusic.co.uk/2016/08/05/festival-review-leefest-2016/' },
-  { outlet: '100 Days and Nights', title: 'The Scene @ LeeFest Presents Neverland 2016', date: '4 August 2016', year: 2016, href: 'https://100daysandnights.com/the-scene-leefest-presents-neverland/' },
-  { outlet: 'RockShot Magazine', title: 'Live: LeeFest Presents: The Neverland @ John Darlings Farm', date: '4 August 2016', year: 2016, href: 'https://rockshotmagazine.com/live-leefest-presents-neverland-2016/' },
-  { outlet: 'BBC Introducing in Kent', title: 'Lee’s audio tour of The Neverland', date: '2 August 2016', year: 2016, href: 'http://www.bbc.co.uk/programmes/p0437x74' },
-  { outlet: 'Summer Festival Guide', title: 'Leefest Presented The Neverland, and it was awesome. Review 2016', date: '1 August 2016', year: 2016, href: 'https://www.summerfestivalguide.co.uk/reviews/2016/08/01/leefest-presented-the-neverland-and-it-was-awesome-review-2016/' },
-  { outlet: 'The Mix Up', title: 'LeeFest presents Neverland, Review', date: 'August 2016', year: 2016, href: 'https://themixup.co.uk/leefest-presents-neverland-review/' },
-  { outlet: 'There Goes The Fear', title: 'LeeFest Presents: The Neverland 2016 Roundup', date: 'August 2016', year: 2016, href: 'https://theregoesthefear.com/2016/08/leefest-presents-the-neverland-2016-roundup.php' },
-  { outlet: 'BBC Introducing in Kent', title: 'Live from LeeFest: The Neverland', date: '30 July 2016', year: 2016, href: 'http://www.bbc.co.uk/programmes/p0417s80' },
-  { outlet: 'BBC Radio 1, Newsbeat', title: 'How LeeFest went from a back garden to a 5,000-person capacity festival', date: '29 July 2016', year: 2016, href: 'https://www.bbc.com/news/newsbeat-36922048' },
-  { outlet: 'Kent on Sunday', title: 'Festival grew out of ban on house parties', date: '24 July 2016', year: 2016 },
-  { outlet: 'Music Week', title: 'Leefest: From the back garden to the big time', date: '19 July 2016', year: 2016, href: 'http://www.musicweek.com/interviews/read/leefest-from-the-back-garden-to-the-big-time/' },
-  { outlet: 'KentOnline', title: 'LeeFest 2016 with Lianne La Havas, Everything Everything and VANT', date: '19 July 2016', year: 2016, href: 'https://www.kentonline.co.uk/whats-on/news/lianne-la-havas-headlines-the-99233/' },
-  { outlet: 'Virtual Festivals', title: 'LeeFest: Lee explains Neverland', date: '15 July 2016', year: 2016 },
-  { outlet: 'Q Magazine', title: 'Festival playlist: LeeFest 2016 by Lee himself', date: '14 July 2016', year: 2016 },
-  { outlet: 'Festival For You', title: 'When an act of teenage rebellion turns into Neverland', date: '10 July 2016', year: 2016, href: 'http://www.festivalforyou.com/news/when-an-act-of-teenage-rebellion-turns-into-neverland' },
-  { outlet: 'eFestivals', title: 'eFestivals speaks to LeeFest Presents: The Neverland founder Lee Denny', date: '4 July 2016', year: 2016, href: 'https://efestivals.co.uk/festivals/leefest/2016/interview-leedenny.shtml' },
-  { outlet: 'The Telegraph', title: 'Plan a garden festival', date: '17 June 2016', year: 2016, href: 'http://www.telegraph.co.uk/food-and-drink/beer-and-food-pairing/plan-a-garden-festival/' },
-  { outlet: 'BBC Radio 6 Music', title: 'Feature on LeeFest: The Neverland', date: '9 June 2016', year: 2016, href: 'http://www.bbc.co.uk/programmes/b07dxtrr' },
-  { outlet: 'FUBAR Radio, Harriet Rose’s show', title: 'Interview with Lee Denny', date: '22 March 2016', year: 2016 },
-  { outlet: 'BBC Introducing in Kent', title: 'Interview with Abbie McCarthy', date: '19 March 2016', year: 2016 },
-  { outlet: 'KentOnline', title: 'LeeFest to mark its tenth year with The Neverland at secret location near Tunbridge Wells', date: '3 February 2016', year: 2016, href: 'https://www.kentonline.co.uk/whats-on/news/leefest-announces-kent-location-70308/' },
-  { outlet: 'KentOnline', title: 'The Neverland location revealed in Edenbridge', date: '2016', year: 2016, href: 'https://www.kentonline.co.uk/whats-on/news/leefest-the-neverland-location-revealed-in-edenbridge-96068/' },
+  { outlet: 'Ad Break Anthems', title: 'Google Android, LeeFest', date: '23 November 2015', year: 2015, href: 'https://adbreakanthems.com/november-23-google-android-leefest/' },
   { outlet: 'LBB Online', title: 'adam&eveDDB takes the party outside for Android', date: '16 November 2015', year: 2015, href: 'https://lbbonline.com/news/adameveddb-takes-the-party-outside-for-latest-fun-filled-android-film' },
+  { outlet: 'The Drum', title: 'Android continues to celebrate millennials’ achievements in new ad', date: '13 November 2015', year: 2015, href: 'https://www.thedrum.com/news/2015/11/13/android-continues-celebrate-millennials-achievements-new-ad' },
   { outlet: 'Just Croydon', title: 'Review of LeeFest 2014: the little music festival that could', date: '24 July 2014', year: 2014, href: 'http://www.justcroydon.com/posts/20/culture/review-of-leefest-2014-the-little-music-festival-that-could' },
   { outlet: 'Festivals For All', title: 'LeeFest 2014 Review', date: 'July 2014', year: 2014, href: 'http://www.festivalsforall.com/article/leefest-2014-review' },
   { outlet: 'The Listening Sessions, podcast', title: 'Episode 4, Leefest', date: '13 May 2014', year: 2014, href: 'https://podcasts.apple.com/gb/podcast/episode-4-leefest/id852482547?i=1000312690291' },

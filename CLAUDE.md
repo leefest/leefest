@@ -8,7 +8,9 @@ Read `README.md` first. This is a public archive of a real festival made by real
 - Credit the photographer on every photo. Do not use photos in which children can be identified.
 - Do not publish addresses, phone numbers, email addresses or anything from private messages.
 - Use names or "they" for people unless you have been told their pronouns.
-- The page grows with the festival: small snapshots for the garden, full width by the last night. Keep that when adding years or images.
+- The page grows with the festival: small snapshots for the garden, full width by 2014 and the 2015 film. Keep that when adding years or images.
+- The story here ends in 2015 with the Android advert and hands over to neverworld.co.uk, which has everything from 2016. Do not add 2016 or later years, acts, awards or press. Keep the shared `@id`s in `app/layout.tsx`.
+- The live address is https://www.leefest.com. The version without www redirects to it.
 - The design is black ink on white paper, like the logo. Let the posters and photographs supply the colour. No coloured panels, novelty type or jokes in headings.
 - The site speaks as “we”, the group of friends who made the festival, in the voice LeeFest used at the time: modest, resourceful, dry and warm. The team’s own words for it in 2012 were energetic, creative, resourceful, approachable, modest and confident. Short sentences, real details, no hype. The humour comes from what happened, not from jokes.
 - British English.

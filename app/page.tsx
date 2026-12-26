@@ -1,4 +1,5 @@
 import EarlyActs from '@/components/EarlyActs'
+import Ending from '@/components/Ending'
 import Eras from '@/components/Eras'
 import FullBleed from '@/components/FullBleed'
 import Hero from '@/components/Hero'
@@ -15,10 +16,11 @@ export default function Home() {
       <main>
         <Story />
         <Eras />
-        <FullBleed photo={photos.fireworks2017} />
+        <FullBleed photo={photos.goldenStage} />
         <EarlyActs />
         <Praise />
         <People />
+        <Ending />
       </main>
       <Next />
     </>

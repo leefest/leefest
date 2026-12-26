@@ -19,7 +19,11 @@ Merging to `main` puts the site live. Every pull request gets its own preview li
 
 Nearly everything is in [`content/leefest.ts`](content/leefest.ts): years, line-ups, photos, awards, quotes and credits. Each year has a `source` note saying where its facts came from.
 
-The press centre at `/press` takes its coverage and standard description from [`content/press.ts`](content/press.ts). The home page widens through four `eras`, set in `components/Eras.tsx`.
+The press centre at `/press` takes its coverage and standard description from [`content/press.ts`](content/press.ts). The home page widens through three `eras`, set in `components/Eras.tsx`, and closes on 2015 in `components/Ending.tsx`.
+
+## Where the story stops
+
+This site covers 2006 to 2015. Everything from 2016 is on [neverworld.co.uk](https://www.neverworld.co.uk), which opens by linking back here. Each year’s line-up, artists, awards, posters and press live on one site only, so please don’t add 2016 or later here. The structured data in `app/layout.tsx` uses ids that both sites share.
 
 - **Add a photo:** save a JPEG no more than 1,600 pixels wide in `public/photos/`, add it to `photos` with its real width and height, a description and the photographer's name, then use it in a year's `photos`.
 - **Add a poster:** save it as `public/posters/leefest-YEAR.jpg` and add `poster: poster(YEAR, width, height)` to that year.

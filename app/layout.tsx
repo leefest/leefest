@@ -5,12 +5,12 @@ import './globals.css'
 
 const sans = Instrument_Sans({ subsets: ['latin', 'latin-ext'], variable: '--font-sans' })
 
-const title = 'LeeFest: the festival that started in a back garden, 2006 to 2017'
+const title = 'LeeFest: the festival that started in a back garden, 2006 to 2015'
 const description =
-  'The story of LeeFest, from 150 people in a back garden in Beckenham in 2006 to an award-winning, volunteer-run independent festival. Posters, photos, line-ups and the people who made it.'
+  'The story of LeeFest, from 150 people in a back garden in Beckenham in 2006 to an award-winning independent festival run by volunteers, a year off and an Android advert in 2015, and what became Neverworld.'
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://leefest.com'),
+  metadataBase: new URL('https://www.leefest.com'),
   title,
   description,
   alternates: { canonical: '/' },
@@ -20,19 +20,38 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = { themeColor: '#f7f7f5' }
 
+/** neverworld.co.uk uses the same two ids, so search engines can join the halves of the story. */
 const structuredData = {
   '@context': 'https://schema.org',
-  '@type': 'Organization',
-  name: 'LeeFest',
-  url: 'https://leefest.com',
-  logo: 'https://leefest.com/leefest-logo.png',
-  description,
-  foundingDate: '2006-08-03',
-  dissolutionDate: '2017-12-13',
-  foundingLocation: { '@type': 'Place', name: 'Beckenham, London' },
-  founder: founders.map((name) => ({ '@type': 'Person', name })),
-  award: awards.map((award) => `${award.title}, ${award.by} ${award.year}`),
-  sameAs: ['https://en.wikipedia.org/wiki/LeeFest'],
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      name: 'LeeFest',
+      url: 'https://www.leefest.com/',
+      about: { '@id': 'https://www.leefest.com/#leefest' },
+      mentions: { '@id': 'https://www.neverworld.co.uk/#neverworld' },
+    },
+    {
+      '@type': 'Organization',
+      '@id': 'https://www.leefest.com/#leefest',
+      name: 'LeeFest',
+      url: 'https://www.leefest.com/',
+      logo: 'https://www.leefest.com/leefest-logo.png',
+      description: `${description} From 2016 the festival continued as Neverworld.`,
+      foundingDate: '2006-08-03',
+      foundingLocation: { '@type': 'Place', name: 'Beckenham, London' },
+      founder: founders.map((name) => ({ '@type': 'Person', name })),
+      award: awards.map((award) => `${award.title}, ${award.by} ${award.year}`),
+      sameAs: ['https://en.wikipedia.org/wiki/LeeFest'],
+    },
+    {
+      '@type': 'Organization',
+      '@id': 'https://www.neverworld.co.uk/#neverworld',
+      name: 'Neverworld',
+      url: 'https://www.neverworld.co.uk/',
+      description: 'The festival that LeeFest became, from 2016.',
+    },
+  ],
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

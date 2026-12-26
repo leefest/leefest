@@ -42,11 +42,6 @@ export const photos = {
   hands2014: photo('2014-hands', 1600, 1067, 'Hands raised in silhouette against bright green light', 'Hands in the crowd, 2014', 'Lou Humphreys'),
   sunset2014: photo('2014-sunset', 800, 533, 'Sun setting behind the bar tent and flags', 'Sunset at Highams Hill Farm, 2014', 'Jaime González'),
   shoulders2014: photo('2014-shoulders', 1000, 667, 'Someone on shoulders with arms out, facing the lit main stage', 'Frightened Rabbit, 2014', 'Liam Bendell'),
-  lianne2016: photo('2016-lianne', 1600, 1066, 'A woodland stage lit purple at night, with a scrapwood pirate town beside it', 'Lianne La Havas at The Neverland, 2016', 'Andrew Benge'),
-  fire2016: photo('2016-fire', 1600, 1066, 'A fire breather sending up a column of flame in the dark', 'The Goldmine, 2016', 'Andrew Benge'),
-  map2016: photo('2016-map', 960, 679, 'Illustrated map of The Neverland showing its woods, lagoon and pirate town', 'The map of The Neverland, 2016'),
-  flamingos2017: photo('2017-flamingos', 1600, 1067, 'A flock of pink plastic flamingos on a small island in a woodland pond', 'Flamingos on the lake, The Neverland, 2017', 'Kate Darkins'),
-  fireworks2017: photo('2017-fireworks', 1600, 1067, 'Fireworks shooting up either side of a packed main stage at night', 'Annie Mac, The Neverland, 2017', 'Kate Darkins'),
 } satisfies Record<string, Photo>
 
 const poster = (year: number, width: number, height: number, caption = `LeeFest ${year} poster`): Photo => ({
@@ -60,7 +55,6 @@ const poster = (year: number, width: number, height: number, caption = `LeeFest 
 
 export type Year = {
   year: number
-  name?: string
   date: string
   place: string
   /** How big it was, in a phrase. Leave out if there is no reliable figure. */
@@ -166,49 +160,26 @@ const years: Year[] = [
     text: 'Our fifth year at Highams Hill, and the last. Several of the names lower down the poster did not stay there long.',
     acts: ['The Cribs', 'Frightened Rabbit', 'Dan le Sac vs Scroobius Pip', 'MØ', 'Years & Years', 'Young Fathers', 'Jack Garratt', 'Maribou State', 'Rae Morris', 'Krafty Kuts', 'Palace', 'The Magic Gang', 'Fickle Friends'],
     poster: poster(2014, 1400, 1980),
-    photos: [photos.goldenStage, photos.hands2014, photos.shoulders2014, photos.sunset2014],
+    photos: [photos.hands2014, photos.shoulders2014, photos.sunset2014],
     source: 'Original poster; eFestivals 2014.',
   },
   {
     year: 2015,
     date: 'A year off',
     place: 'No festival',
-    text: 'A fallow year. We were all volunteers, most of us with full-time jobs, and the festival had grown faster than any of us expected. Lee started Camp Wildfire. In November, Android told the story of the garden in a television advert.',
-    source: 'eFestivals interview, 4 July 2016; The Drum, 13 November 2015; the festival’s own announcement plan, January 2015.',
-  },
-  {
-    year: 2016,
-    name: 'LeeFest Presents: The Neverland',
-    date: '28 to 30 July',
-    place: 'Near Edenbridge, Kent',
-    size: 'Capacity 5,000.',
-    text: 'Ten years on, we came back with somewhere you never had to grow up: a wooded farm in Kent, rebuilt as Skull Ridge, The Neverwoods and Mermaids Lagoon.',
-    acts: ['Lianne La Havas', 'Circa Waves', 'Everything Everything', 'Ghostpoet', 'Roots Manuva', 'Shura', 'Little Simz', 'Loyle Carner', 'The 2 Bears', 'Submotion Orchestra'],
-    poster: poster(2016, 1384, 2100, 'The Neverland, first line-up poster, 2016'),
-    photos: [photos.lianne2016, photos.fire2016, photos.map2016],
-    source: 'Original poster; KentOnline; eFestivals.',
-  },
-  {
-    year: 2017,
-    name: 'LeeFest Presents: The Neverland',
-    date: '10 to 12 August',
-    place: 'Near Edenbridge, Kent',
-    size: 'Capacity 5,000.',
-    text: 'The last one with Lee’s name on it. It had long since stopped being about one person’s garden, and that December it became Neverworld.',
-    acts: ['Jake Bugg', 'Annie Mac', 'Slaves', 'Kae Tempest', 'Jungle (DJ set)', 'Wild Beasts', 'Tom Grennan', 'Parcels', 'Georgia', 'Shame', 'Maribou State'],
-    poster: poster(2017, 1288, 1796, 'The Neverland line-up poster, 2017'),
-    photos: [photos.flamingos2017],
-    source: 'Original poster; eFestivals 2017; KentOnline; Access All Areas, 13 December 2017 (rename). Reason for the name: the festival’s own notes, November 2015.',
+    text: 'We were all volunteers, most of us with full-time jobs, and the festival had grown faster than any of us expected. So we took a summer off. Then Android made an advert about the garden, and that November it was on television.',
+    source: 'The Drum, 13 November 2015 (the advert); the festival’s own announcement plan, January 2015 (volunteers and jobs); eFestivals interview, 4 July 2016 (year off).',
   },
 ]
 
-/** The page gets wider with each of these, as the festival did. */
+/** The page gets wider with each of these, as the festival did. 2015 is the ending. */
 export const eras = [
   { name: 'The garden', scale: 'garden', from: 2006, to: 2007 },
   { name: 'The field', scale: 'field', from: 2008, to: 2009 },
-  { name: 'The farm', scale: 'farm', from: 2010, to: 2015 },
-  { name: 'The Neverland', scale: 'neverland', from: 2016, to: 2017 },
+  { name: 'The farm', scale: 'farm', from: 2010, to: 2014 },
 ].map((era) => ({ ...era, years: years.filter(({ year }) => year >= era.from && year <= era.to) }))
+
+export const lastYear = years[years.length - 1]
 
 /**
  * Chosen by how well known they are now, not by where they were on the poster.
@@ -218,16 +189,12 @@ export const eras = [
  * Charts, the Mercury Prize, the BRITs and Wikipedia, checked December 2026.
  */
 export const earlyActs = [
-  { name: 'Little Simz', year: 2016, played: 'Friday, main stage', since: 'Won the Mercury Prize in 2022 and headlined The O2 in 2025.' },
   { name: 'Bastille', year: 2012, played: 'Saturday afternoon, main stage', since: 'Three number one albums and a BRIT Award. Pompeii came out eight months later.' },
   { name: 'London Grammar', year: 2013, played: 'Saturday, around dusk', since: 'First album out that September. Two number ones since.' },
   { name: 'Clean Bandit', year: 2013, played: 'Sunday', since: 'Rather Be was a number one six months later, and won a Grammy. Three more number ones followed.' },
   { name: 'Years & Years', year: 2014, played: 'Saturday, third from the top', since: 'BBC Sound of 2015 the next January, then a number one single and album.' },
   { name: 'MØ', year: 2014, played: 'Saturday, second from the top', since: 'Lean On, a year later, was one of the best-selling songs in the world.' },
-  { name: 'Loyle Carner', year: 2016, played: 'On the bill, Thursday, Tootles Circus', since: 'First album six months later. Two Mercury nominations since.' },
   { name: 'Young Fathers', year: 2014, played: 'On the bill, Friday, Lava Lounge', since: 'Won the Mercury Prize that October. Scored 28 Years Later.' },
-  { name: 'Tom Grennan', year: 2017, played: 'On the bill, Friday afternoon, main stage', since: 'Three number one albums in a row.' },
-  { name: 'Parcels', year: 2017, played: 'Friday, half an hour, main stage', since: 'Coachella and Glastonbury in 2025.' },
 ]
 
 /** On the bill early, in the order they appeared. Same sources as above. */
@@ -235,36 +202,26 @@ export const moreActs = [
   'Starsmith (2009)',
   'Public Service Broadcasting (2011, 2012 and 2013)',
   'Jack Garratt (2014)',
-  'Maribou State (2014 and 2017)',
+  'Maribou State (2014)',
   'Palace (2014)',
-  'The Big Moon (2016)',
-  'Georgia (2017)',
-  'Hak Baker (2017)',
-  'Hannah Peel (2017)',
-  'Shame (2017)',
-  'Sorry (2017)',
 ]
 
 export type Award = { title: string; by: string; year: number }
 
 /**
  * 2009: NME, November 2009. 2012: The Line of Best Fit, 29 October 2012.
- * 2016: National Outdoor Events Association winners announcement.
+ * Awards from 2016 onwards are on neverworld.co.uk.
  */
 export const awards: Award[] = [
   { title: 'Grass Roots Festival Award', by: 'UK Festival Awards', year: 2009 },
   { title: 'Best Independent Festival', by: 'AIM Independent Music Awards', year: 2012 },
-  { title: 'Event Team of the Year', by: 'National Outdoor Events Association', year: 2016 },
 ]
 
 /**
  * 2009: the festival's press release. 2012: Festival Kidz. 2013: The Quietus
- * (AIM) and Access All Areas (line-up). 2014: DIY. 2016: UK Festival Awards
- * shortlist, 31 October 2016, and the NOEA announcement.
+ * (AIM) and Access All Areas (line-up). 2014: DIY.
  */
 export const nominations: Award[] = [
-  { title: 'Runner-up, Event of the Year', by: 'National Outdoor Events Association', year: 2016 },
-  { title: 'Grass Roots Festival Award', by: 'UK Festival Awards', year: 2016 },
   { title: 'Best Independent Festival', by: 'AIM Independent Music Awards', year: 2014 },
   { title: 'Best Independent Festival', by: 'AIM Independent Music Awards', year: 2013 },
   { title: 'Best Line-Up', by: 'UK Festival Awards', year: 2013 },
@@ -273,17 +230,16 @@ export const nominations: Award[] = [
   { title: 'Best Toilets', by: 'UK Festival Awards', year: 2009 },
 ]
 
-/** Given to one of us rather than all of us. Flavour, December 2012; NOEA, November 2016. */
+/** Given to one of us rather than all of us. Flavour, December 2012. */
 export const personalAwards: (Award & { to: string })[] = [
-  { title: 'Judges’ Award', by: 'National Outdoor Events Association', year: 2016, to: 'Lee Denny' },
   { title: 'Achievement Through the Arts', by: 'Spirit of London Awards', year: 2012, to: 'Lee Denny' },
 ]
 
 export const quotes = [
   {
-    text: 'LeeFest has a talent for picking tomorrow’s next big British acts.',
-    by: '100 Days and Nights, 2016',
-    href: 'https://100daysandnights.com/the-scene-leefest-presents-neverland/',
+    text: 'A gem in the abundance of corporate and plain old boring festivals.',
+    by: 'Clash, 2012',
+    href: 'https://www.clashmusic.com/live/leefest-2012/',
   },
   {
     text: 'A very friendly, non-corporate affair with a big heart and a lot of enthusiasm.',
@@ -297,22 +253,20 @@ export const quotes = [
 ]
 
 /** Each of these is in content/press.ts. */
-export const coverage = ['BBC Radio 1', 'BBC Radio 6 Music', 'The Guardian', 'ITV News', 'The Telegraph', 'Music Week', 'Time Out', 'Clash', 'DIY']
+export const coverage = ['BBC News', 'The Guardian', 'ITV News', 'Xfm', 'Campaign', 'Time Out', 'Louder Than War', 'DIY', 'the Financial Times']
 
 /** Alphabetical by surname, always together and always the same size. */
 export const founders = ['Alex Brooks', 'Andy Denny', 'Lee Denny', 'David Hayes', 'Rich LeGate']
 
 export const alsoCredited = [
   { name: 'Luke Jackson', note: 'Won the My Generation Award at the Total Production International Awards for LeeFest, aged 19.' },
-  { name: 'Julia “Jules” Lowe', note: 'First played LeeFest with Keston Cobblers Club, then became its creative director.' },
-  { name: 'Chris Meredith', note: 'Booked the line-ups and became a director of the festival. Chris died in September 2019.' },
+  { name: 'Julia “Jules” Lowe', note: 'First played LeeFest with Keston Cobblers Club, then became creative director of Neverworld.' },
+  { name: 'Chris Meredith', note: 'Helped with the 2014 bookings as a friend and agent, then became a director of Neverworld. Chris died in September 2019.' },
   { name: 'Finlay Dow-Smith', note: 'Played the very first LeeFest, and came back as Starsmith.' },
   { name: 'Squib Swain', note: 'Artist liaison in the early field years, and visuals in the garden in 2007.' },
-  { name: 'Steph Denny, Phil Grice and Liam Hall', note: 'Led the bars, the power and the site in 2016.' },
-  { name: 'Sophie Howe, Ali Monk, Sophie Sandham and James Wallace', note: 'The 2017 team, with Sophie Sandham on sustainability, Ali on traders and James on marketing.' },
 ]
 
-export const photographers = ['Liam Bendell', 'Andrew Benge', 'Kate Darkins', 'Jaime González', 'Lou Humphreys', 'Gem Redford', 'WardPics']
+export const photographers = ['Liam Bendell', 'Jaime González', 'Lou Humphreys', 'Gem Redford', 'WardPics']
 
 export const film = {
   youtubeId: 'fJSOIvMmBTs',
@@ -320,7 +274,7 @@ export const film = {
 }
 
 export const links = {
-  neverworld: 'https://neverworld.co.uk',
+  neverworld: 'https://www.neverworld.co.uk',
   leeDenny: 'https://leedenny.com',
   wildkind: 'https://wildkind.co.uk',
 }

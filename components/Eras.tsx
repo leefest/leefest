@@ -1,5 +1,4 @@
 import { eras, type Photo, type Year } from '@/content/leefest'
-import Film from './Film'
 import Picture from './Picture'
 
 /** Each era is wider, and its years larger, than the one before. */
@@ -7,7 +6,6 @@ const scales: Record<string, { width: string; year: string; share: number }> = {
   garden: { width: 'pr-[24%] sm:max-w-[42rem] sm:pr-0', year: 'text-[clamp(1.75rem,2.4vw,2.25rem)]', share: 42 },
   field: { width: 'pr-[10%] sm:max-w-[56rem] sm:pr-0', year: 'text-[clamp(2.5rem,4.2vw,4rem)]', share: 60 },
   farm: { width: 'max-w-[78rem]', year: 'text-[clamp(3.5rem,7.5vw,7.25rem)]', share: 85 },
-  neverland: { width: '', year: 'text-[clamp(5rem,15vw,15rem)]', share: 95 },
 }
 
 /** Images side by side at one height, whatever their shapes. Stacked on phones. */
@@ -35,7 +33,6 @@ function Entry({ entry, scale }: { entry: Year; scale: (typeof scales)[string] }
       <h3 className={`${scale.year} -ml-[0.04em] leading-[0.95] tracking-[-0.045em] tabular-nums`}>{entry.year}</h3>
       <div className="mt-5 grid gap-x-8 gap-y-5 sm:grid-cols-[2fr_3fr] lg:mt-7">
         <div>
-          {entry.name && <p className="font-medium">{entry.name}</p>}
           <p className="font-medium">{entry.date}</p>
           <p className="text-quiet">{entry.place}</p>
           {entry.size && <p className="text-quiet">{entry.size}</p>}
@@ -57,7 +54,6 @@ function Entry({ entry, scale }: { entry: Year; scale: (typeof scales)[string] }
           ))}
         </div>
       )}
-      {entry.year === 2015 && <Film />}
     </li>
   )
 }
