@@ -34,8 +34,11 @@ The posters for 2006 and 2008 have a home address, phone numbers and an email ad
 
 The Google `verification` code in `app/layout.tsx` and the `.txt` key in `public/` (Bing, through IndexNow) prove who owns the site. Please leave both in place.
 
+## The 2015 film
+
+The film is stored with Mux, not here, because this repository is public. `app/api/film/route.ts` signs a short-lived address for it and a Mux playback restriction limits it to leefest.com. That needs two secrets in the Vercel project settings, `MUX_SIGNING_KEY_ID` and `MUX_SIGNING_KEY`, both from a signing key made in the Mux dashboard. The film won't play on preview deployments or localhost.
+
 ## Still missing
 
-- A copy of the 2015 Android film we may publish. The one on YouTube is private, so the page links to a report about it.
 - A clean scan of the 2007 and 2010 posters (the ones here are restored copies)
 - The names of the photographers behind the pictures credited to "LeeFest archive"
