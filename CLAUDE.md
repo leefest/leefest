@@ -4,10 +4,10 @@ Read `README.md` first. This is a public archive of a real festival made by real
 
 - Facts live in `content/leefest.ts` and `content/press.ts`. Never add a date, number, act, award or quote without a source, and record the source beside it. If sources disagree, use the safest wording and note the conflict.
 - Wikipedia is wrong about some LeeFest dates. The first festival was 3 August 2006 (original poster), and 2012 was 29 and 30 June.
-- Credit is shared. The five co-founders are always listed together, alphabetically by surname, at the same size. Do not describe LeeFest as one person's work. They are the only people credited by name for making it, so do not add a wider crew list. Photographers are credited in captions.
+- Credit is shared. The five co-founders are always listed together, alphabetically by surname, at the same size. Do not describe LeeFest as one person's work. They are the only people credited by name for making it, so do not add a wider crew list.
 - Do not give anyone’s age. Published headlines and quotes stay as printed.
 - Write “Julia Lowe”, not “Jules”.
-- Credit the photographer on every photo. Do not use photos in which children can be identified.
+- Captions say what a photo shows. Do not add photographer credits anywhere on the site. Do not use photos in which children can be identified.
 - Do not publish addresses, phone numbers, email addresses or anything from private messages.
 - Never add the 2015 film file to this repository, which is public. It lives on Mux and plays only on leefest.com.
 - Use names or "they" for people unless you have been told their pronouns.

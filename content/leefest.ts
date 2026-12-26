@@ -11,20 +11,18 @@ export type Photo = {
   height: number
   alt: string
   caption: string
-  credit: string
 }
-
-const ARCHIVE = 'LeeFest archive'
 
 const photo = (
   file: string,
   width: number,
   height: number,
   alt: string,
-  caption: string,
-  credit: string = ARCHIVE
-): Photo => ({ src: `/photos/${file}.jpg`, width, height, alt, caption, credit })
+  caption: string
+): Photo => ({ src: `/photos/${file}.jpg`, width, height, alt, caption })
 
+// Known photographers, for our records only: Gem Redford (main2013),
+// WardPics (bubbles2013), Liam Bendell (shoulders2014).
 export const photos = {
   paint2014: photo('2014-paint', 1800, 1201, 'A packed crowd throwing red, yellow and blue powder paint into the air in front of a big top and a giant painted palm tree', 'The paint fight, 2014'),
   gardenFromStage: photo('2007-garden-from-stage', 604, 453, 'View over a drum kit to people sitting on the lawn of a leafy back garden', 'From the stage, back garden, 2007'),
@@ -36,12 +34,12 @@ export const photos = {
   build2011: photo('2011-build', 1600, 1200, 'Two people unloading a truck, one in a T-shirt reading: LeeFest is what happens when your parents go away', 'Unloading. The T-shirt reads “LeeFest is what happens when your parents go away”, 2011'),
   evening2012: photo('2012-evening', 800, 533, 'Low sun over a blue big top, with people crossing the field and someone in a straw hat taking a photo', 'Evening by the big top, 2012'),
   koala2012: photo('2012-koala-dj', 800, 533, 'A DJ in a koala onesie seen from behind, playing to a full tent', 'DJ in a koala suit, 2012'),
-  main2013: photo('2013-main-stage', 640, 427, 'A large seated crowd in the sun in front of the main stage', 'Main stage, 2013', 'Gem Redford'),
-  bubbles2013: photo('2013-bubbles', 1600, 1068, 'Giant soap bubbles floating over people outside a tent', 'Bubbles, 2013', 'WardPics'),
+  main2013: photo('2013-main-stage', 640, 427, 'A large seated crowd in the sun in front of the main stage', 'Main stage, 2013'),
+  bubbles2013: photo('2013-bubbles', 1600, 1068, 'Giant soap bubbles floating over people outside a tent', 'Bubbles, 2013'),
   noisettes2013: photo('2013-noisettes', 640, 427, 'A singer in a gold skirt silhouetted against the dusk, one arm out over the crowd', 'Noisettes, 2013'),
   scroobius2014: photo('2014-scroobius-pip', 1000, 667, 'Scroobius Pip at the edge of the stage at dusk, facing a crowd with their hands up', 'Scroobius Pip, 2014'),
   night2014: photo('2014-night', 1800, 1201, 'A crowd at night facing a brightly lit stage hung with LeeFest banners', 'Dan le Sac vs Scroobius Pip, main stage, 2014'),
-  shoulders2014: photo('2014-shoulders', 1000, 667, 'Someone on shoulders with arms out, facing the lit main stage', 'Frightened Rabbit, 2014', 'Liam Bendell'),
+  shoulders2014: photo('2014-shoulders', 1000, 667, 'Someone on shoulders with arms out, facing the lit main stage', 'Frightened Rabbit, 2014'),
 } satisfies Record<string, Photo>
 
 const poster = (year: number, width: number, height: number, caption = `LeeFest ${year} poster`): Photo => ({
@@ -50,7 +48,6 @@ const poster = (year: number, width: number, height: number, caption = `LeeFest 
   height,
   alt: `Poster for LeeFest ${year}`,
   caption,
-  credit: ARCHIVE,
 })
 
 export type Year = {
