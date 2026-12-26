@@ -1,7 +1,7 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import { Instrument_Sans } from 'next/font/google'
-import { awards, founders } from '@/content/leefest'
+import { awards, founders, links } from '@/content/leefest'
 import './globals.css'
 
 const sans = Instrument_Sans({ subsets: ['latin', 'latin-ext'], variable: '--font-sans' })
@@ -43,7 +43,12 @@ const structuredData = {
       description: `${description} From 2016 the festival continued as Neverworld.`,
       foundingDate: '2006-08-03',
       foundingLocation: { '@type': 'Place', name: 'Beckenham, London' },
-      founder: founders.map((name) => ({ '@type': 'Person', name })),
+      founder: founders.map((name) => ({
+        '@type': 'Person',
+        name,
+        // The same id as leedenny.com, so search engines know it is the same person.
+        ...(name === 'Lee Denny' && { '@id': `${links.leeDenny}/#lee-denny`, url: `${links.leeDenny}/` }),
+      })),
       award: awards.map((award) => `${award.title}, ${award.by} ${award.year}`),
       sameAs: ['https://en.wikipedia.org/wiki/LeeFest'],
     },

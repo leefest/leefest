@@ -8,6 +8,11 @@
     scroll-behavior: smooth;
   }
 
+  /* Keep the page still behind an enlarged image. */
+  html:has(dialog[open]) {
+    overflow: hidden;
+  }
+
   body {
     @apply bg-paper font-sans leading-relaxed text-ink antialiased;
   }

@@ -39,7 +39,7 @@ export default function Zoom({ photo, sizes, priority }: Props) {
               <span>
                 {photo.caption}. {photo.credit}
               </span>
-              <button type="button" onClick={() => dialog.current?.close()} className="-my-2 min-h-11 shrink-0 underline underline-offset-4">
+              <button type="button" onClick={() => dialog.current?.close()} className="-mt-2 min-h-11 shrink-0 underline underline-offset-4">
                 Close
               </button>
             </figcaption>

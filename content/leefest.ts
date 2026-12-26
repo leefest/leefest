@@ -72,7 +72,7 @@ const years: Year[] = [
     date: 'Thursday 3 August',
     place: 'A back garden in Beckenham',
     size: 'About 150 people. No Portaloos.',
-    text: 'The line-up was booked within hours of the car leaving the drive. The stage came from school, in exchange for a crate of ale for the caretaker. None of us could drive, so we wheeled it a mile home in shopping trolleys. Steve ran the door and charged the council £3 each to come in. We raised £250 for Teenage Cancer Trust.',
+    text: 'The line-up was booked within hours of the car leaving the drive. The stage came from school, in exchange for a crate of ale for the caretaker. None of us could drive, so we wheeled it a mile home in shopping trolleys. Steve ran the door and charged the people from the council £3 each to come in. We raised £250 for Teenage Cancer Trust.',
     acts: ['Isobel', 'Jamo! at the Disco', 'Kyrill', 'Femme Fatale', 'James Bran', 'B>L<T', 'Grandpa Snail'],
     poster: poster(2006, 600, 410),
     photos: [photos.gardenNight],
@@ -109,7 +109,7 @@ const years: Year[] = [
     acts: ['The Holloways', 'Saving Aimee', 'Sam Isaac', 'The Xcerts', 'The Skints', 'A1 Bassline', 'Tomb Crew', 'Starsmith'],
     poster: poster(2009, 1400, 2100),
     photos: [photos.beach2009],
-    source: 'Original poster. Crowd: festival records range from 1,000 to 1,200; Wikipedia says 1,500, which was the capacity. Savings and awards night: the festival’s own history, 2012. Portaloos: its 2009 history.',
+    source: 'Original poster. Crowd: festival records range from 1,000 to 1,200; Wikipedia and StandOut (1 March 2010) say 1,500, which was the capacity. Savings and awards night: the festival’s own history, 2012. Portaloos: its 2009 history.',
   },
   {
     year: 2010,
@@ -126,18 +126,18 @@ const years: Year[] = [
     year: 2011,
     date: '12 and 13 August',
     place: 'Highams Hill Farm',
-    text: 'Two days before we opened, London was rioting and we could see the smoke from the site. The police and the council let us go ahead. The people who came, and the way they were with each other, restored our faith. Louder Than War thought it felt “rather more like a village fete than a music festival, although in a good way”.',
+    text: 'The week we opened, there were riots across London and we could see the smoke from the site. The police and the council let us go ahead. The people who came, and the way they were with each other, restored our faith. Louder Than War thought it felt “rather more like a village fete than a music festival, although in a good way”.',
     acts: ['British Sea Power', 'Young Knives', 'Get Cape. Wear Cape. Fly', 'Fenech-Soler', 'DJ Fresh', 'The Whip', 'Little Comets', 'Dutch Uncles', 'To Kill a King'],
     poster: poster(2011, 1400, 1972),
     photos: [photos.build2011],
-    source: 'Original poster; Louder Than War review, 17 August 2011; Wikipedia. The riots: the festival’s own history, 2012.',
+    source: 'Original poster; Louder Than War review, 17 August 2011; Wikipedia. The riots: the festival’s own history, 2012, which says two days before opening. The nearest rioting, in Croydon and Bromley, was on 8 August, four days before, so the text says that week.',
   },
   {
     year: 2012,
     date: '29 and 30 June',
     place: 'Highams Hill Farm',
     size: 'Capacity 2,500.',
-    text: 'We decided to stop growing for a while and make it better instead. It won Best Independent Festival at the AIM Independent Music Awards.',
+    text: 'We decided to stop growing for a while and make it better instead. That year LeeFest won Best Independent Festival at the AIM Independent Music Awards.',
     acts: ['Mystery Jets', 'Ghostpoet', 'Bastille', 'Slow Club', 'Summer Camp', 'Casiokids', 'Jakwob', 'Public Service Broadcasting', 'The Skints'],
     poster: poster(2012, 1400, 1977),
     photos: [photos.main2012, photos.koala2012],
@@ -258,9 +258,9 @@ export const coverage = ['BBC News', 'The Guardian', 'ITV News', 'Xfm', 'Campaig
 /** Alphabetical by surname, always together and always the same size. */
 export const founders = ['Alex Brooks', 'Andy Denny', 'Lee Denny', 'David Hayes', 'Rich LeGate']
 
+/** The copy on YouTube (fJSOIvMmBTs) is now private, so this links to a report instead. */
 export const film = {
-  youtubeId: 'fJSOIvMmBTs',
-  title: 'Android: LeeFest (2015)',
+  report: 'https://lbbonline.com/news/adameveddb-takes-the-party-outside-for-latest-fun-filled-android-film',
 }
 
 export const links = {

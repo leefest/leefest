@@ -13,7 +13,8 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: '/press' },
-  openGraph: { title, description, url: '/press', siteName: 'LeeFest', type: 'website', locale: 'en_GB' },
+  openGraph: { title, description, url: '/press', siteName: 'LeeFest', type: 'website', locale: 'en_GB', images: ['/opengraph-image.jpg'] },
+  twitter: { card: 'summary_large_image', title, description, images: ['/opengraph-image.jpg'] },
 }
 
 const years = eras.flatMap((era) => era.years)
