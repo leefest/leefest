@@ -44,6 +44,7 @@ export const photos = {
   shoulders2014: photo('2014-shoulders', 1000, 667, 'Someone on shoulders with arms out, facing the lit main stage', 'Frightened Rabbit, 2014', 'Liam Bendell'),
   lianne2016: photo('2016-lianne', 1600, 1066, 'A woodland stage lit purple at night, with a scrapwood pirate town beside it', 'Lianne La Havas at The Neverland, 2016', 'Andrew Benge'),
   fire2016: photo('2016-fire', 1600, 1066, 'A fire breather sending up a column of flame in the dark', 'The Goldmine, 2016', 'Andrew Benge'),
+  map2016: photo('2016-map', 960, 679, 'Illustrated map of The Neverland showing its woods, lagoon and pirate town', 'The map of The Neverland, 2016'),
   flamingos2017: photo('2017-flamingos', 1600, 1067, 'A flock of pink plastic flamingos on a small island in a woodland pond', 'Flamingos on the lake, The Neverland, 2017', 'Kate Darkins'),
   fireworks2017: photo('2017-fireworks', 1600, 1067, 'Fireworks shooting up either side of a packed main stage at night', 'Annie Mac, The Neverland, 2017', 'Kate Darkins'),
 } satisfies Record<string, Photo>
@@ -133,8 +134,9 @@ const years: Year[] = [
     place: 'Highams Hill Farm',
     text: 'Two days before we opened, London was rioting and we could see the smoke from the site. The police and the council let us go ahead. The people who came, and the way they were with each other, restored our faith. Louder Than War thought it felt “rather more like a village fete than a music festival, although in a good way”.',
     acts: ['British Sea Power', 'Young Knives', 'Get Cape. Wear Cape. Fly', 'Fenech-Soler', 'DJ Fresh', 'The Whip', 'Little Comets', 'Dutch Uncles', 'To Kill a King'],
+    poster: poster(2011, 1400, 1972),
     photos: [photos.build2011],
-    source: 'Louder Than War review, 17 August 2011; Wikipedia. The riots: the festival’s own history, 2012.',
+    source: 'Original poster; Louder Than War review, 17 August 2011; Wikipedia. The riots: the festival’s own history, 2012.',
   },
   {
     year: 2012,
@@ -143,8 +145,9 @@ const years: Year[] = [
     size: 'Capacity 2,500.',
     text: 'We decided to stop growing for a while and make it better instead. It won Best Independent Festival at the AIM Independent Music Awards.',
     acts: ['Mystery Jets', 'Ghostpoet', 'Bastille', 'Slow Club', 'Summer Camp', 'Casiokids', 'Jakwob', 'Public Service Broadcasting', 'The Skints'],
+    poster: poster(2012, 1400, 1977),
     photos: [photos.main2012, photos.koala2012],
-    source: 'eFestivals, DIY and Clash. Wikipedia gives July, which is wrong. The decision not to grow: the festival’s own history, January 2012.',
+    source: 'Original poster; eFestivals, DIY and Clash. Wikipedia gives July, which is wrong. The decision not to grow: the festival’s own history, January 2012.',
   },
   {
     year: 2013,
@@ -152,8 +155,9 @@ const years: Year[] = [
     place: 'Highams Hill Farm',
     text: 'We wanted to stay independent, so we asked the people who came. On Kickstarter, 680 of them put in more than £50,000, and 160 joined the Campfire Cabinet to help decide what we did next.',
     acts: ['Noisettes', 'Delphic', 'London Grammar', 'Clean Bandit', 'Public Service Broadcasting', 'King Charles', 'Stanton Warriors', 'The Skints'],
+    poster: poster(2013, 1400, 1807),
     photos: [photos.main2013, photos.bubbles2013, photos.guitars2013],
-    source: 'urban75; Access All Areas, 6 May 2014 (Kickstarter).',
+    source: 'Original poster; urban75; Access All Areas, 6 May 2014 (Kickstarter).',
   },
   {
     year: 2014,
@@ -161,8 +165,9 @@ const years: Year[] = [
     place: 'Highams Hill Farm',
     text: 'Our fifth year at Highams Hill, and the last. Several of the names lower down the poster did not stay there long.',
     acts: ['The Cribs', 'Frightened Rabbit', 'Dan le Sac vs Scroobius Pip', 'MØ', 'Years & Years', 'Young Fathers', 'Jack Garratt', 'Maribou State', 'Rae Morris', 'Krafty Kuts', 'Palace', 'The Magic Gang', 'Fickle Friends'],
+    poster: poster(2014, 1400, 1980),
     photos: [photos.goldenStage, photos.hands2014, photos.shoulders2014, photos.sunset2014],
-    source: 'eFestivals 2014.',
+    source: 'Original poster; eFestivals 2014.',
   },
   {
     year: 2015,
@@ -180,7 +185,7 @@ const years: Year[] = [
     text: 'Ten years on, we came back with somewhere you never had to grow up: a wooded farm in Kent, rebuilt as Skull Ridge, The Neverwoods and Mermaids Lagoon.',
     acts: ['Lianne La Havas', 'Circa Waves', 'Everything Everything', 'Ghostpoet', 'Roots Manuva', 'Shura', 'Little Simz', 'Loyle Carner', 'The 2 Bears', 'Submotion Orchestra'],
     poster: poster(2016, 1384, 2100, 'The Neverland, first line-up poster, 2016'),
-    photos: [photos.lianne2016, photos.fire2016],
+    photos: [photos.lianne2016, photos.fire2016, photos.map2016],
     source: 'Original poster; KentOnline; eFestivals.',
   },
   {
@@ -191,8 +196,9 @@ const years: Year[] = [
     size: 'Capacity 5,000.',
     text: 'The last one with Lee’s name on it. It had long since stopped being about one person’s garden, and that December it became Neverworld.',
     acts: ['Jake Bugg', 'Annie Mac', 'Slaves', 'Kae Tempest', 'Jungle (DJ set)', 'Wild Beasts', 'Maribou State'],
+    poster: poster(2017, 1288, 1796, 'The Neverland line-up poster, 2017'),
     photos: [photos.flamingos2017],
-    source: 'eFestivals 2017; KentOnline; Access All Areas, 13 December 2017 (rename). Reason for the name: the festival’s own notes, November 2015.',
+    source: 'Original poster; eFestivals 2017; KentOnline; Access All Areas, 13 December 2017 (rename). Reason for the name: the festival’s own notes, November 2015.',
   },
 ]
 

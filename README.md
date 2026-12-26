@@ -28,6 +28,5 @@ The posters for 2006 and 2008 have a home address, phone numbers and an email ad
 
 ## Still missing
 
-- Posters for 2011, 2012, 2013, 2014 and 2017
 - A clean scan of the 2007 and 2010 posters (the ones here are restored copies)
 - The names of the photographers behind the pictures credited to "LeeFest archive"
