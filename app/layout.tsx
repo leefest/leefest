@@ -17,6 +17,8 @@ export const metadata: Metadata = {
   alternates: { canonical: '/' },
   openGraph: { title, description, url: '/', siteName: 'LeeFest', type: 'website', locale: 'en_GB' },
   twitter: { card: 'summary_large_image', title, description },
+  // Proves ownership to Google Search Console. Keep it, or access is lost.
+  verification: { google: 'zer8_VHXwYcnhWbvKmjKlD6J7EhPIzRWjJtMKTNxnU4' },
 }
 
 export const viewport: Viewport = { themeColor: '#f7f7f5' }
