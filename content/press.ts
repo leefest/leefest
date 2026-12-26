@@ -19,7 +19,6 @@ export const boilerplate = {
 }
 
 export const reviews = [
-  { text: 'A gem in the abundance of corporate and plain old boring festivals', by: 'Clash, 2012', href: 'https://www.clashmusic.com/live/leefest-2012/' },
   { text: 'This impromptu shindig has flourished into a two-day extravaganza', by: 'DIY, 2012', href: 'https://diymag.com/review/live/leefest-2012' },
   { text: 'LeeFest has an excellent spirit and ethos', by: 'eFestivals, 2013', href: 'https://www.efestivals.co.uk/festivals/leefest/2013/review-overview.shtml' },
 ]
