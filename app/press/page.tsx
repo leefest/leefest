@@ -2,12 +2,11 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import Next from '@/components/Next'
-import Picture from '@/components/Picture'
 import { awards, earlyActs, eras, founders, links, nominations, personalAwards, photos, type Award } from '@/content/leefest'
 import { boilerplate, coverage, reviews } from '@/content/press'
 
 const title = 'LeeFest press centre'
-const description = 'Facts, awards, press coverage, posters and images from LeeFest, the UK music festival that began in a back garden in 2006 and became Neverworld.'
+const description = 'Facts, awards, press coverage and downloads from LeeFest, the UK music festival that began in a back garden in 2006 and became Neverworld.'
 
 export const metadata: Metadata = {
   title,
@@ -19,8 +18,15 @@ export const metadata: Metadata = {
 
 const years = eras.flatMap((era) => era.years)
 const coverageYears = [...new Set(coverage.map(({ year }) => year))].sort((a, b) => b - a)
-const posters = years.flatMap(({ poster }) => poster ?? [])
-const images = [photos.gardenFromStage, photos.gardenNight, photos.main2008, photos.evening2012]
+// Links only: every picture is already shown on the front page, and none should appear twice.
+const downloads = [
+  { name: 'Logo', files: [{ label: 'LeeFest logo (PNG)', src: '/leefest-logo.png' }] },
+  { name: 'Posters', files: years.flatMap(({ year, poster }) => (poster ? [{ label: `${year}`, src: poster.src }] : [])) },
+  {
+    name: 'Photographs',
+    files: [photos.gardenNight, photos.gardenFromStage, photos.main2008, photos.evening2012].map(({ caption, src }) => ({ label: caption, src })),
+  },
+]
 
 const facts = [
   ['Ran', '3 August 2006 to 13 July 2014, with a year off in 2015'],
@@ -109,7 +115,7 @@ export default function Press() {
         </Section>
 
         <Section id="coverage" title="Coverage">
-          <div className="mb-14 grid gap-10 md:grid-cols-3">
+          <div className="mb-14 grid gap-10 md:grid-cols-2">
             {reviews.map((review) => (
               <figure key={review.by}>
                 <blockquote className="text-lead">“{review.text}”</blockquote>
@@ -147,25 +153,28 @@ export default function Press() {
           </p>
         </Section>
 
-        <Section id="images" title="Posters and images">
+        <Section id="downloads" title="Downloads">
           <p className="max-w-2xl">
-            Select an image to enlarge it, then save it from there. These come from the festival’s own archive. Please ask us before using any other photograph from this site.
+            These come from the festival’s own archive, and you can see them all on the{' '}
+            <Link href="/" className="link">
+              front page
+            </Link>
+            . Please ask us before using any other photograph from this site.
           </p>
-          <p className="mt-4">
-            <a href="/leefest-logo.png" download className="link inline-block py-2">
-              Download the logo (PNG)
-            </a>
-          </p>
-          <div className="mt-10 grid grid-cols-2 items-start gap-x-5 gap-y-8 md:grid-cols-3">
-            {posters.map((poster) => (
-              <Picture key={poster.src} photo={poster} sizes="(min-width: 768px) 22vw, 45vw" />
+          <dl className="mt-12">
+            {downloads.map(({ name, files }) => (
+              <div key={name} className="grid gap-x-8 border-t border-rule py-4 sm:grid-cols-[1fr_4fr]">
+                <dt className="py-2 font-medium">{name}</dt>
+                <dd className={name === 'Photographs' ? 'flex flex-col items-start' : 'flex flex-wrap gap-x-6'}>
+                  {files.map(({ label, src }) => (
+                    <a key={src} href={src} download className="link inline-block py-2 tabular-nums" aria-label={name === 'Posters' ? `${label} poster` : undefined}>
+                      {label}
+                    </a>
+                  ))}
+                </dd>
+              </div>
             ))}
-          </div>
-          <div className="mt-10 grid grid-cols-2 items-start gap-x-5 gap-y-8">
-            {images.map((photo) => (
-              <Picture key={photo.src} photo={photo} sizes="(min-width: 768px) 34vw, 45vw" />
-            ))}
-          </div>
+          </dl>
         </Section>
       </main>
       <Next />

@@ -8,6 +8,7 @@ Read `README.md` first. This is a public archive of a real festival made by real
 - Do not give anyone’s age. Published headlines and quotes stay as printed.
 - Write “Julia Lowe”, not “Jules”.
 - Captions say what a photo shows. Do not add photographer credits anywhere on the site. Do not use photos in which children can be identified.
+- Nothing appears twice on this site. The press page links to picture files instead of showing pictures already on the front page. Repeats between this site and neverworld.co.uk or leedenny.com are fine.
 - Do not publish addresses, phone numbers, email addresses or anything from private messages.
 - Never add the 2015 film file to this repository, which is public. It lives on Mux and plays only on leefest.com.
 - Use names or "they" for people unless you have been told their pronouns.
