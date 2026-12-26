@@ -258,16 +258,6 @@ export const coverage = ['BBC News', 'The Guardian', 'ITV News', 'Xfm', 'Campaig
 /** Alphabetical by surname, always together and always the same size. */
 export const founders = ['Alex Brooks', 'Andy Denny', 'Lee Denny', 'David Hayes', 'Rich LeGate']
 
-export const alsoCredited = [
-  { name: 'Luke Jackson', note: 'Won the My Generation Award at the Total Production International Awards for LeeFest, aged 19.' },
-  { name: 'Julia “Jules” Lowe', note: 'First played LeeFest with Keston Cobblers Club, then became creative director of Neverworld.' },
-  { name: 'Chris Meredith', note: 'Helped with the 2014 bookings as a friend and agent, then became a director of Neverworld. Chris died in September 2019.' },
-  { name: 'Finlay Dow-Smith', note: 'Played the very first LeeFest, and came back as Starsmith.' },
-  { name: 'Squib Swain', note: 'Artist liaison in the early field years, and visuals in the garden in 2007.' },
-]
-
-export const photographers = ['Liam Bendell', 'Jaime González', 'Lou Humphreys', 'Gem Redford', 'WardPics']
-
 export const film = {
   youtubeId: 'fJSOIvMmBTs',
   title: 'Android: LeeFest (2015)',

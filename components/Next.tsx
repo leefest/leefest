@@ -3,7 +3,7 @@ import { links } from '@/content/leefest'
 const since = [
   {
     name: 'Wildkind',
-    text: 'Lee Denny and Jules Lowe’s company, home to Camp Wildfire for adults and Camp Kindling for families.',
+    text: 'Lee Denny and Julia Lowe’s company, home to Camp Wildfire for adults and Camp Kindling for families.',
     href: links.wildkind,
     label: 'wildkind.co.uk',
   },
