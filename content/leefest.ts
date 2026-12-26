@@ -76,7 +76,7 @@ const years: Year[] = [
     acts: ['Isobel', 'Jamo! at the Disco', 'Kyrill', 'Femme Fatale', 'James Bran', 'B>L<T', 'Grandpa Snail'],
     poster: poster(2006, 600, 410),
     photos: [photos.gardenNight],
-    source: 'Date and acts: original poster (3 August 2006 was a Thursday). Wikipedia gives 31 August, which is the 2007 date. £250: 2008 poster. Stage, trolleys and Steve: the festival’s own history, 2012. No Portaloos: the festival’s own history, 2009. Lee’s age, 16 (in components/Story.tsx): confirmed by Lee, 26 December 2026.',
+    source: 'Date and acts: original poster (3 August 2006 was a Thursday). Wikipedia gives 31 August, which is the 2007 date. £250: 2008 poster. Stage, trolleys and Steve: the festival’s own history, 2012. No Portaloos: the festival’s own history, 2009.',
   },
   {
     year: 2007,
