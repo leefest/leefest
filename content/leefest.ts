@@ -62,69 +62,69 @@ export type Year = {
   name?: string
   date: string
   place: string
-  /** Drawn in the growth chart. Leave out if there is no reliable figure. */
-  size?: { label: string; short: string; people: number; kind: 'attendance' | 'capacity' }
+  /** How big it was, in a phrase. Leave out if there is no reliable figure. */
+  size?: string
   text: string
   acts?: string[]
   poster?: Photo
-  photo?: Photo
+  photos?: Photo[]
   source: string
 }
 
-export const years: Year[] = [
+const years: Year[] = [
   {
     year: 2006,
     date: 'Thursday 3 August',
     place: 'A back garden in Beckenham',
-    size: { label: 'About 150 people', short: 'About 150', people: 150, kind: 'attendance' },
+    size: 'About 150 people. No Portaloos.',
     text: 'The line-up was booked within hours of the car leaving the drive. The stage came from school, in exchange for a crate of ale for the caretaker. None of us could drive, so we wheeled it a mile home in shopping trolleys. Steve ran the door and charged the council £3 each to come in. We raised £250 for Teenage Cancer Trust.',
     acts: ['Isobel', 'Jamo! at the Disco', 'Kyrill', 'Femme Fatale', 'James Bran', 'B>L<T', 'Grandpa Snail'],
     poster: poster(2006, 600, 410),
-    photo: photos.gardenNight,
+    photos: [photos.gardenNight],
     source: 'Date and acts: original poster (3 August 2006 was a Thursday). Wikipedia gives 31 August, which is the 2007 date. £250: 2008 poster. Stage, trolleys and Steve: the festival’s own history, 2012. No Portaloos: the festival’s own history, 2009.',
   },
   {
     year: 2007,
     date: 'Friday 31 August',
     place: 'The same back garden',
-    size: { label: '300 to 350 people', short: '300 to 350', people: 350, kind: 'attendance' },
-    text: 'We were allowed to do it again. Two stages this time, a £5 ticket you printed at home, a silent disco where you brought your own iPod, and one Portaloo on the drive. We raised £500 for Save the Children, and were then turfed out of the garden for good.',
+    size: '300 to 350 people. One Portaloo.',
+    text: 'We were allowed to do it again. Two stages this time, a £5 ticket you printed at home, a silent disco where you brought your own iPod, and one toilet craned onto the drive. We raised £500 for Save the Children, and were then turfed out of the garden for good.',
     acts: ['Dot By Miro', 'BLT', 'Pinero', 'Jade Fox', 'Daniel Peterson', 'November Criminals', 'Martyn Snow Band'],
     poster: poster(2007, 1400, 1970),
-    photo: photos.gardenStage,
+    photos: [photos.gardenStage],
     source: 'Original poster and invite. £500: 2008 poster. Crowd: 300 in the 2009 history, 350 in the 2012 history. Portaloo and leaving the garden: the festival’s own history, 2009 and 2012.',
   },
   {
     year: 2008,
     date: 'Saturday 30 August',
     place: 'Mains Field, Hawksbrook Lane, Beckenham',
-    size: { label: '500 to 600 people', short: '500 to 600', people: 600, kind: 'attendance' },
+    size: '500 to 600 people. Six Portaloos.',
     text: 'Our old headmaster lent us a playing field, and we had a month to fill it. That meant a licence, fencing, lights, and a bouncy castle. We raised around £500 for Age Concern. It was still very, very DIY.',
     acts: ['Linchpin', 'One Way to Kansas', 'The Skints', 'Southbound', 'Catfish Blue'],
     poster: poster(2008, 424, 600),
-    photo: photos.main2008,
+    photos: [photos.main2008],
     source: 'Original poster; local newspaper report, 10 September 2008 (500 people, £500 for Age Concern, organisers Andy Denny, Lee Denny and Alex Brooks). The festival’s own 2009 history says over 600 people, and supplies the Portaloos and “very, very DIY”. The headmaster: its 2012 history.',
   },
   {
     year: 2009,
     date: 'Saturday 15 August',
     place: 'Hawksbrook Lane, Beckenham',
-    size: { label: 'More than 1,000 people', short: 'Over 1,000', people: 1000, kind: 'attendance' },
+    size: 'More than 1,000 people. Fourteen Portaloos.',
     text: 'A few of us put in our savings to book professional artists for the first time. We built a beach, and the profits went to Kids Company. That winter we sat in the cheap seats at the UK Festival Awards and heard our name read out. Rich and Lee went up to collect it, piggyback most of the way.',
     acts: ['The Holloways', 'Saving Aimee', 'Sam Isaac', 'The Xcerts', 'The Skints', 'A1 Bassline', 'Tomb Crew', 'Starsmith'],
     poster: poster(2009, 1400, 2100),
-    photo: photos.beach2009,
+    photos: [photos.beach2009],
     source: 'Original poster. Crowd: festival records range from 1,000 to 1,200; Wikipedia says 1,500, which was the capacity. Savings and awards night: the festival’s own history, 2012. Portaloos: its 2009 history.',
   },
   {
     year: 2010,
     date: 'Saturday 14 August',
     place: 'Highams Hill Farm, Bromley',
-    size: { label: 'About 2,000 people', short: 'About 2,000', people: 2000, kind: 'attendance' },
+    size: 'About 2,000 people.',
     text: 'Too loud for Beckenham, we went looking for a farmer who would have us. The council took some persuading, so we read up on licensing law and the physics of noise, and got our licence. There was room for camping at last.',
     acts: ['The Futureheads', 'Does It Offend You, Yeah?', 'The King Blues', 'Fenech-Soler', 'Hot Club de Paris', 'Johnny Foreigner', 'King Charles', 'Keston Cobblers Club', 'Starsmith', 'Jakwob'],
     poster: poster(2010, 1024, 1536),
-    photo: photos.friends2010,
+    photos: [photos.friends2010],
     source: 'Original poster; DIY review. Wikipedia lists Bastille for 2010, but they are not on the poster, so they are left out here. Noise, farm and licence: the festival’s own history, 2012.',
   },
   {
@@ -133,17 +133,17 @@ export const years: Year[] = [
     place: 'Highams Hill Farm',
     text: 'Two days before we opened, London was rioting and we could see the smoke from the site. The police and the council let us go ahead. The people who came, and the way they were with each other, restored our faith. Louder Than War thought it felt “rather more like a village fete than a music festival, although in a good way”.',
     acts: ['British Sea Power', 'Young Knives', 'Get Cape. Wear Cape. Fly', 'Fenech-Soler', 'DJ Fresh', 'The Whip', 'Little Comets', 'Dutch Uncles', 'To Kill a King'],
-    photo: photos.build2011,
+    photos: [photos.build2011],
     source: 'Louder Than War review, 17 August 2011; Wikipedia. The riots: the festival’s own history, 2012.',
   },
   {
     year: 2012,
     date: '29 and 30 June',
     place: 'Highams Hill Farm',
-    size: { label: 'capacity 2,500', short: '2,500', people: 2500, kind: 'capacity' },
+    size: 'Capacity 2,500.',
     text: 'We decided to stop growing for a while and make it better instead. It won Best Independent Festival at the AIM Independent Music Awards.',
     acts: ['Mystery Jets', 'Ghostpoet', 'Bastille', 'Slow Club', 'Summer Camp', 'Casiokids', 'Jakwob', 'Public Service Broadcasting', 'The Skints'],
-    photo: photos.main2012,
+    photos: [photos.main2012, photos.koala2012],
     source: 'eFestivals, DIY and Clash. Wikipedia gives July, which is wrong. The decision not to grow: the festival’s own history, January 2012.',
   },
   {
@@ -152,7 +152,7 @@ export const years: Year[] = [
     place: 'Highams Hill Farm',
     text: 'We wanted to stay independent, so we asked the people who came. On Kickstarter, 680 of them put in more than £50,000, and 160 joined the Campfire Cabinet to help decide what we did next.',
     acts: ['Noisettes', 'Delphic', 'London Grammar', 'Clean Bandit', 'Public Service Broadcasting', 'King Charles', 'Stanton Warriors', 'The Skints'],
-    photo: photos.main2013,
+    photos: [photos.main2013, photos.bubbles2013, photos.guitars2013],
     source: 'urban75; Access All Areas, 6 May 2014 (Kickstarter).',
   },
   {
@@ -161,7 +161,7 @@ export const years: Year[] = [
     place: 'Highams Hill Farm',
     text: 'Our fifth year at Highams Hill, and the last. Several of the names lower down the poster did not stay there long.',
     acts: ['The Cribs', 'Frightened Rabbit', 'Dan le Sac vs Scroobius Pip', 'MØ', 'Years & Years', 'Young Fathers', 'Jack Garratt', 'Maribou State', 'Rae Morris', 'Krafty Kuts', 'Palace', 'The Magic Gang', 'Fickle Friends'],
-    photo: photos.shoulders2014,
+    photos: [photos.goldenStage, photos.hands2014, photos.shoulders2014, photos.sunset2014],
     source: 'eFestivals 2014.',
   },
   {
@@ -176,11 +176,11 @@ export const years: Year[] = [
     name: 'LeeFest Presents: The Neverland',
     date: '28 to 30 July',
     place: 'Near Edenbridge, Kent',
-    size: { label: 'capacity 5,000', short: '5,000', people: 5000, kind: 'capacity' },
+    size: 'Capacity 5,000.',
     text: 'Ten years on, we came back with somewhere you never had to grow up: a wooded farm in Kent, rebuilt as Skull Ridge, The Neverwoods and Mermaids Lagoon.',
     acts: ['Lianne La Havas', 'Circa Waves', 'Everything Everything', 'Ghostpoet', 'Roots Manuva', 'Shura', 'Little Simz', 'Loyle Carner', 'The 2 Bears', 'Submotion Orchestra'],
     poster: poster(2016, 1384, 2100, 'The Neverland, first line-up poster, 2016'),
-    photo: photos.lianne2016,
+    photos: [photos.lianne2016, photos.fire2016],
     source: 'Original poster; KentOnline; eFestivals.',
   },
   {
@@ -188,13 +188,21 @@ export const years: Year[] = [
     name: 'LeeFest Presents: The Neverland',
     date: '10 to 12 August',
     place: 'Near Edenbridge, Kent',
-    size: { label: 'capacity 5,000', short: '5,000', people: 5000, kind: 'capacity' },
+    size: 'Capacity 5,000.',
     text: 'The last one with Lee’s name on it. It had long since stopped being about one person’s garden, and that December it became Neverworld.',
     acts: ['Jake Bugg', 'Annie Mac', 'Slaves', 'Kae Tempest', 'Jungle (DJ set)', 'Wild Beasts', 'Maribou State'],
-    photo: photos.flamingos2017,
+    photos: [photos.flamingos2017],
     source: 'eFestivals 2017; KentOnline; Access All Areas, 13 December 2017 (rename). Reason for the name: the festival’s own notes, November 2015.',
   },
 ]
+
+/** The page gets wider with each of these, as the festival did. */
+export const eras = [
+  { name: 'The garden', scale: 'garden', from: 2006, to: 2007 },
+  { name: 'The field', scale: 'field', from: 2008, to: 2009 },
+  { name: 'The farm', scale: 'farm', from: 2010, to: 2015 },
+  { name: 'The Neverland', scale: 'neverland', from: 2016, to: 2017 },
+].map((era) => ({ ...era, years: years.filter(({ year }) => year >= era.from && year <= era.to) }))
 
 /** Acts who played before the thing they are now best known for. */
 export const earlyActs = [

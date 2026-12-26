@@ -7,7 +7,7 @@ export default function People() {
         <h2 id="people" className="text-title">
           Founded by
         </h2>
-        <ul className="text-display font-medium">
+        <ul className="text-title font-medium">
           {founders.map((name) => (
             <li key={name}>{name}</li>
           ))}
