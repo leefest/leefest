@@ -30,6 +30,10 @@ This site covers 2006 to 2015. Everything from 2016 is on [neverworld.co.uk](htt
 
 The posters for 2006 and 2008 have a home address, phone numbers and an email address painted out. Please keep it that way.
 
+## Search engines
+
+The Google `verification` code in `app/layout.tsx` and the `.txt` key in `public/` (Bing, through IndexNow) prove who owns the site. Please leave both in place.
+
 ## Still missing
 
 - A clean scan of the 2007 and 2010 posters (the ones here are restored copies)
