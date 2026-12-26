@@ -5,7 +5,7 @@ export default function People() {
     <section className="wrap section" aria-labelledby="people">
       <div className="split">
         <h2 id="people" className="text-title">
-          Founded by
+          Co-founders
         </h2>
         <div>
           <ul className="text-title font-medium">

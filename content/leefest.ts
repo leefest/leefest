@@ -127,7 +127,7 @@ const years: Year[] = [
     date: '12 and 13 August',
     place: 'Highams Hill Farm',
     text: 'The week we opened, there were riots across London and we could see the smoke from the site. The police and the council let us go ahead. The people who came, and the way they were with each other, restored our faith. Louder Than War thought it felt “rather more like a village fete than a music festival, although in a good way”.',
-    acts: ['British Sea Power', 'Young Knives', 'Get Cape. Wear Cape. Fly', 'Fenech-Soler', 'DJ Fresh', 'The Whip', 'Little Comets', 'Dutch Uncles', 'To Kill a King'],
+    acts: ['British Sea Power', 'Young Knives', 'Get Cape. Wear Cape. Fly', 'Fenech-Soler', 'DJ Fresh', 'The Whip', 'Little Comets', 'Dutch Uncles', 'Public Service Broadcasting', 'To Kill a King'],
     poster: poster(2011, 1400, 1972),
     photos: [photos.build2011],
     source: 'Original poster; Louder Than War review, 17 August 2011; Wikipedia. The poster says Warlingham, which is the farm’s postal town; the farm is in the borough of Bromley. The riots: the festival’s own history, 2012, which says two days before opening. The nearest rioting, in Croydon and Bromley, was on 8 August, four days before, so the text says that week.',
@@ -193,13 +193,13 @@ export const earlyActs = [
   { name: 'Clean Bandit', year: 2013, played: 'Sunday', since: 'Rather Be was a number one six months later, and won a Grammy. Three more number ones followed.' },
   { name: 'Years & Years', year: 2014, played: 'Saturday, third from the top', since: 'BBC Sound of 2015 the next January, then a number one single and two number one albums.' },
   { name: 'MØ', year: 2014, played: 'Saturday, second from the top', since: 'Lean On, a year later, was one of the best-selling songs in the world.' },
+  { name: 'Public Service Broadcasting', year: '2011, 2012 and 2013', played: 'On the bill, starting two years before their first album', since: 'Three top five albums, two BBC Proms, and Alexandra Palace in 2026.' },
   { name: 'Young Fathers', year: 2014, played: 'On the bill, Friday, Lava Lounge', since: 'Won the Mercury Prize that October. Scored 28 Years Later.' },
 ]
 
 /** On the bill early, in the order they appeared. Same sources as above. */
 export const moreActs = [
   'Starsmith (2009)',
-  'Public Service Broadcasting (2011, 2012 and 2013)',
   'Jack Garratt (2014)',
   'Maribou State (2014)',
   'Palace (2014)',
